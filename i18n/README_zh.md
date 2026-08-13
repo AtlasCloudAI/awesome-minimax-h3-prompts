@@ -36,11 +36,11 @@
 
 ## 🤔 MiniMax H3 是什么？
 
-MiniMax H3 是字节跳动继 MiniMax H3 之后推出的下一代多模态视频生成模型，面向参考素材驱动的视频创作、更完整的叙事、音视频同步和精确的视觉控制。
+MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、视频、音频的生成、编辑和参考当成彼此独立的任务，而是把文本、图片、视频和声音放进同一个多模态上下文里一并读取并生成，每条输出都自带原生立体声。
 
-**上线信息：** MiniMax H3 预计于 2026 年 8 月上线。Atlas Cloud 是 MiniMax H3 首批 API 上线的官方合作伙伴之一。
+**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。
 
-公开的 MiniMax H3 发布资料描述了最长 30 秒、原生 4K、最多 50 个多模态参考素材和局部区域编辑等能力。这些是已发布的能力信息，不应直接视为所有 API 都支持的固定参数。
+**取自 H3 官方手册的参数：** 输出 4–15 秒、24 FPS，自带原生立体声；768p 或 1440p（推荐 1440p，768p 可超分）；画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾帧模式下继承输入图的画幅。参考输入：最多 9 张图片、最多 3 段视频（每段 2–15 秒、合计 ≤15 秒）、最多 3 段音频（合计 ≤15 秒，音频必须与图片或视频同时提供）。
 
 **Availability note:** reference limits, duration, resolution and editing controls differ per provider — check the model page before a billable run.
 
@@ -100,7 +100,7 @@ MiniMax H3 是字节跳动继 MiniMax H3 之后推出的下一代多模态视频
 | 提示词总数 | **52** |
 | 分类数 | **16** |
 | 预览视频数 | **52** |
-| 最后更新 | **2026-08-06** |
+| 最后更新 | **2026-08-13** |
 
 <a id="browse-by-category"></a>
 
@@ -1815,4 +1815,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-06.
+> 此 README 为自动生成。 2026-08-13.

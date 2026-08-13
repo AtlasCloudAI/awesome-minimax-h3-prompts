@@ -1,6 +1,6 @@
-# 🎬 MiniMax H3 提示詞大全 + MiniMax H3
+# 🎬 MiniMax H3 提示詞大全
 
-> 精选 MiniMax H3 官方案例视频提示词——品牌大片、动态图形、剧情、电商、游戏、工业等场景,每条都附真实生成成片。
+> 精選 MiniMax H3 官方案例影片提示詞——品牌大片、動態圖形、劇情、電商、遊戲、工業等場景，每條都附真實生成成片。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -36,11 +36,11 @@
 
 ## 🤔 MiniMax H3 是什麼？
 
-MiniMax H3 是字節跳動繼 MiniMax H3 之後推出的下一代多模態影片生成模型，面向參考素材驅動的影片創作、更完整的敘事、音影片同步和精確的視覺控制。
+MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、影片、音訊的生成、編輯和參考當成彼此獨立的任務，而是把文字、圖片、影片和聲音放進同一個多模態上下文裡一併讀取並生成，每條輸出都自帶原生立體聲。
 
-**上線資訊：** MiniMax H3 預計於 2026 年 8 月上線。Atlas Cloud 是 MiniMax H3 首批 API 上線的官方合作夥伴之一。
+**可用性：** H3 目前已可在 Atlas Cloud 上呼叫，共三個端點——[文生影片](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[圖生影片](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[參考生影片](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。
 
-公開的 MiniMax H3 發布資料描述了最長 30 秒、原生 4K、最多 50 個多模態參考素材和局部區域編輯等能力。這些是已發布的能力資訊，不應直接視為所有 API 都支援的固定參數。
+**取自 H3 官方手冊的參數：** 輸出 4–15 秒、24 FPS，自帶原生立體聲；768p 或 1440p（推薦 1440p，768p 可超分）；畫幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾幀模式下繼承輸入圖的畫幅。參考輸入：最多 9 張圖片、最多 3 段影片（每段 2–15 秒、合計 ≤15 秒）、最多 3 段音訊（合計 ≤15 秒，音訊必須與圖片或影片同時提供）。
 
 **Availability note:** reference limits, duration, resolution and editing controls differ per provider — check the model page before a billable run.
 
@@ -100,7 +100,7 @@ MiniMax H3 是字節跳動繼 MiniMax H3 之後推出的下一代多模態影片
 | 提示詞總數 | **52** |
 | 分類數 | **16** |
 | 預覽影片數 | **52** |
-| 最後更新 | **2026-08-06** |
+| 最後更新 | **2026-08-13** |
 
 <a id="browse-by-category"></a>
 
@@ -1815,4 +1815,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-06.
+> 此 README 為自動生成。 2026-08-13.

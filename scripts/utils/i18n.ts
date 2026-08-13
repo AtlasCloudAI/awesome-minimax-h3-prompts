@@ -127,8 +127,8 @@ const zh: Translation = {
 
 const zhTW: Translation = {
   ...zh,
-  title: "MiniMax H3 提示詞大全 + MiniMax H3",
-  subtitle: "精选 MiniMax H3 官方案例视频提示词——品牌大片、动态图形、剧情、电商、游戏、工业等场景,每条都附真实生成成片。",
+  title: "MiniMax H3 提示詞大全",
+  subtitle: "精選 MiniMax H3 官方案例影片提示詞——品牌大片、動態圖形、劇情、電商、遊戲、工業等場景，每條都附真實生成成片。",
   copyright: "所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。",
   current: "目前",
   view: "查看",

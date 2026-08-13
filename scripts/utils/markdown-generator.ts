@@ -135,12 +135,12 @@ const homeCopyZh: HomeCopy = {
     "**Storyboard 静帧：** Seedream 5.0 Pro。**当前默认视频模型：** MiniMax H3。**MiniMax H3：** 只有所选服务商实际提供模型和明确参数限制时才使用。",
   modelIntro: "MiniMax H3 是什么？",
   modelDescription:
-    "MiniMax H3 是字节跳动继 MiniMax H3 之后推出的下一代多模态视频生成模型，面向参考素材驱动的视频创作、更完整的叙事、音视频同步和精确的视觉控制。",
+    "MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、视频、音频的生成、编辑和参考当成彼此独立的任务，而是把文本、图片、视频和声音放进同一个多模态上下文里一并读取并生成，每条输出都自带原生立体声。",
   promptGuide: "MiniMax H3 提示词指南",
   launchStatus:
-    "**上线信息：** MiniMax H3 预计于 2026 年 8 月上线。Atlas Cloud 是 MiniMax H3 首批 API 上线的官方合作伙伴之一。",
+    "**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。",
   capabilityIntro:
-    "公开的 MiniMax H3 发布资料描述了最长 30 秒、原生 4K、最多 50 个多模态参考素材和局部区域编辑等能力。这些是已发布的能力信息，不应直接视为所有 API 都支持的固定参数。",
+    "**取自 H3 官方手册的参数：** 输出 4–15 秒、24 FPS，自带原生立体声；768p 或 1440p（推荐 1440p，768p 可超分）；画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾帧模式下继承输入图的画幅。参考输入：最多 9 张图片、最多 3 段视频（每段 2–15 秒、合计 ≤15 秒）、最多 3 段音频（合计 ≤15 秒，音频必须与图片或视频同时提供）。",
   referenceBinding: "**参考绑定：** 明确每张图片、每段视频或音频分别控制什么。",
   observableAction: "**可观察动作：** 按时间顺序写清画面中真正发生的事件、反应和状态变化。",
   spatialRelations: "**空间关系：** 写清主体、物体与镜头之间的位置和相对关系。",
@@ -179,12 +179,12 @@ const homeCopyZhTw: HomeCopy = {
     "**Storyboard 靜幀：** Seedream 5.0 Pro。**目前預設影片模型：** MiniMax H3。**MiniMax H3：** 只有所選服務商實際提供模型和明確參數限制時才使用。",
   modelIntro: "MiniMax H3 是什麼？",
   modelDescription:
-    "MiniMax H3 是字節跳動繼 MiniMax H3 之後推出的下一代多模態影片生成模型，面向參考素材驅動的影片創作、更完整的敘事、音影片同步和精確的視覺控制。",
+    "MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、影片、音訊的生成、編輯和參考當成彼此獨立的任務，而是把文字、圖片、影片和聲音放進同一個多模態上下文裡一併讀取並生成，每條輸出都自帶原生立體聲。",
   promptGuide: "MiniMax H3 提示詞指南",
   launchStatus:
-    "**上線資訊：** MiniMax H3 預計於 2026 年 8 月上線。Atlas Cloud 是 MiniMax H3 首批 API 上線的官方合作夥伴之一。",
+    "**可用性：** H3 目前已可在 Atlas Cloud 上呼叫，共三個端點——[文生影片](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[圖生影片](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[參考生影片](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。",
   capabilityIntro:
-    "公開的 MiniMax H3 發布資料描述了最長 30 秒、原生 4K、最多 50 個多模態參考素材和局部區域編輯等能力。這些是已發布的能力資訊，不應直接視為所有 API 都支援的固定參數。",
+    "**取自 H3 官方手冊的參數：** 輸出 4–15 秒、24 FPS，自帶原生立體聲；768p 或 1440p（推薦 1440p，768p 可超分）；畫幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾幀模式下繼承輸入圖的畫幅。參考輸入：最多 9 張圖片、最多 3 段影片（每段 2–15 秒、合計 ≤15 秒）、最多 3 段音訊（合計 ≤15 秒，音訊必須與圖片或影片同時提供）。",
   referenceBinding: "**參考綁定：** 明確每張圖片、每段影片或音訊分別控制什麼。",
   observableAction: "**可觀察動作：** 按時間順序寫清畫面中真正發生的事件、反應和狀態變化。",
   spatialRelations: "**空間關係：** 寫清主體、物體與鏡頭之間的位置和相對關係。",
