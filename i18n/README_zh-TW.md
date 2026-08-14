@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-52%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-56%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **52** |
-| 分類數 | **16** |
-| 預覽影片數 | **52** |
-| 最後更新 | **2026-08-13** |
+| 提示詞總數 | **56** |
+| 分類數 | **17** |
+| 預覽影片數 | **56** |
+| 最後更新 | **2026-08-14** |
 
 <a id="browse-by-category"></a>
 
@@ -123,6 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
+- [`Twitter Community`](#category-17): **4**
 
 <a id="all-prompts"></a>
 
@@ -1590,6 +1591,90 @@ https://arena-test.xaminim.com/?case_id=2337
 ▍环境音（贯穿全片）- 只使用老式电车车厢内的真实声音：车轮与轨道的低沉摩擦声、车厢轻微摇晃声、扶手环碰撞声、车门按钮细小机械声、纸质车票摩擦声、布面座椅被碰到的声音、拍摄者小声惊呼和急促脚步声- 手绘动画声音：极轻的粉笔摩擦声、玻璃上滑动的细小刮擦声、柔软电子颤音、短促滑稽的鸣叫声
 ```
 
+<a id="category-17"></a>
+
+### Twitter Community (4)
+
+### No. 1: Rusted Padlock Panic And Repair
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** ManuAGI 🤖 - ( ManuIn )
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt describing a rusted padlock restoration scene with dramatic elements like a seized keyhole and a panicked owner.
+
+#### 提示詞
+
+```text
+Padlock buried in heavy rust, Keyhole completely seized, Owner watching in panic, Locksmith treating every tool
+```
+
+### No. 2: Times Square Transforms Into Impossible Architecture
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt for a photorealistic 15-second video showing Times Square at sunset transforming into impossible architecture.
+
+#### 提示詞
+
+```text
+integrated_multimodal_description:  15-second, 16:9, ultra-photorealistic live-action epic Hollywood science-fiction sequence. Times Square, Manhattan at sunset. Begin as completely normal reality, then transform into enormous impossible architecture while
+```
+
+### No. 3: Elderly Man In Darkness Lights Match
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A photorealistic magical realism scene starting in blackness, featuring an elderly man and a physically coherent visual transformation of a burning match.
+
+#### 提示詞
+
+```text
+photorealistic live-action magical realism. Begin in absolute featureless blackness. An elderly man exists alone in the darkness. The visual transformation must remain physically coherent: the burning match appears to
+```
+
+### No. 4: Woman On High-Speed Train First Frame
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt specifying the exact first video frame to preserve a blonde woman's appearance and a modern train interior.
+
+#### 提示詞
+
+```text
+<Picture 1> is the EXACT first frame of the video. Preserve the woman, her face, blonde hair, cream knit outfit, white boots, seated pose, brown leather seat, modern luxury high-speed train interior, panoramic windows
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -1815,4 +1900,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-13.
+> 此 README 為自動生成。 2026-08-14.

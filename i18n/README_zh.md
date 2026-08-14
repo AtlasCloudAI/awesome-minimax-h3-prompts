@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-52%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-56%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **52** |
-| 分类数 | **16** |
-| 预览视频数 | **52** |
-| 最后更新 | **2026-08-13** |
+| 提示词总数 | **56** |
+| 分类数 | **17** |
+| 预览视频数 | **56** |
+| 最后更新 | **2026-08-14** |
 
 <a id="browse-by-category"></a>
 
@@ -123,6 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
+- [`Twitter Community`](#category-17): **4**
 
 <a id="all-prompts"></a>
 
@@ -1590,6 +1591,90 @@ https://arena-test.xaminim.com/?case_id=2337
 ▍环境音（贯穿全片）- 只使用老式电车车厢内的真实声音：车轮与轨道的低沉摩擦声、车厢轻微摇晃声、扶手环碰撞声、车门按钮细小机械声、纸质车票摩擦声、布面座椅被碰到的声音、拍摄者小声惊呼和急促脚步声- 手绘动画声音：极轻的粉笔摩擦声、玻璃上滑动的细小刮擦声、柔软电子颤音、短促滑稽的鸣叫声
 ```
 
+<a id="category-17"></a>
+
+### Twitter Community (4)
+
+### No. 1: 生锈挂锁的恐慌与修复
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** ManuAGI 🤖 - ( ManuIn )
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个描述生锈挂锁修复场景的提示，包含钥匙孔卡住和主人惊慌失措等戏剧性元素。
+
+#### 提示词
+
+```text
+Padlock buried in heavy rust, Keyhole completely seized, Owner watching in panic, Locksmith treating every tool
+```
+
+### No. 2: 时代广场变形为不可能建筑
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FoldingEnd A.I.
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于制作15秒超写实视频的提示，展示日落时分时代广场变形为不可能建筑的景象。
+
+#### 提示词
+
+```text
+integrated_multimodal_description:  15-second, 16:9, ultra-photorealistic live-action epic Hollywood science-fiction sequence. Times Square, Manhattan at sunset. Begin as completely normal reality, then transform into enormous impossible architecture while
+```
+
+### No. 3: 黑暗中老人点燃火柴
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FoldingEnd A.I.
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个超写实魔幻现实主义场景提示，始于一片漆黑，描绘一位老人以及燃烧火柴在物理上连贯的视觉转变。
+
+#### 提示词
+
+```text
+photorealistic live-action magical realism. Begin in absolute featureless blackness. An elderly man exists alone in the darkness. The visual transformation must remain physically coherent: the burning match appears to
+```
+
+### No. 4: 高速列车上的女人（第一帧）
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FoldingEnd A.I.
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个精确指定视频第一帧的提示，旨在保留一位金发女性的样貌以及现代列车内部环境。
+
+#### 提示词
+
+```text
+<Picture 1> is the EXACT first frame of the video. Preserve the woman, her face, blonde hair, cream knit outfit, white boots, seated pose, brown leather seat, modern luxury high-speed train interior, panoramic windows
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精选提示词
@@ -1815,4 +1900,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-13.
+> 此 README 为自动生成。 2026-08-14.

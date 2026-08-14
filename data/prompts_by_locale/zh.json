@@ -981,5 +981,101 @@
     "source_link": "",
     "language": "zh",
     "featured": false
+  },
+  {
+    "id": "x_2088117397744226428",
+    "sort_order": 53,
+    "title": "生锈挂锁的恐慌与修复",
+    "description": "一个描述生锈挂锁修复场景的提示，包含钥匙孔卡住和主人惊慌失措等戏剧性元素。",
+    "prompt": "Padlock buried in heavy rust, Keyhole completely seized, Owner watching in panic, Locksmith treating every tool",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4",
+    "author_name": "ManuAGI 🤖 - ( ManuIn )",
+    "source_platform": "x",
+    "source_link": "https://x.com/ManuAGI01/status/2088117397744226428",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088117397744226428",
+      "x_author_handle": "ManuAGI01",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088117397744226428.mp4"
+    }
+  },
+  {
+    "id": "x_2088114194352648696",
+    "sort_order": 55,
+    "title": "时代广场变形为不可能建筑",
+    "description": "一个用于制作15秒超写实视频的提示，展示日落时分时代广场变形为不可能建筑的景象。",
+    "prompt": "integrated_multimodal_description:  15-second, 16:9, ultra-photorealistic live-action epic Hollywood science-fiction sequence. Times Square, Manhattan at sunset. Begin as completely normal reality, then transform into enormous impossible architecture while",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088114194352648696",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088114194352648696",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088114194352648696.mp4"
+    }
+  },
+  {
+    "id": "x_2088107607294685640",
+    "sort_order": 56,
+    "title": "黑暗中老人点燃火柴",
+    "description": "一个超写实魔幻现实主义场景提示，始于一片漆黑，描绘一位老人以及燃烧火柴在物理上连贯的视觉转变。",
+    "prompt": "photorealistic live-action magical realism. Begin in absolute featureless blackness. An elderly man exists alone in the darkness. The visual transformation must remain physically coherent: the burning match appears to",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088107607294685640",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088107607294685640",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088107607294685640.mp4"
+    }
+  },
+  {
+    "id": "x_2088060516027785340",
+    "sort_order": 59,
+    "title": "高速列车上的女人（第一帧）",
+    "description": "一个精确指定视频第一帧的提示，旨在保留一位金发女性的样貌以及现代列车内部环境。",
+    "prompt": "<Picture 1> is the EXACT first frame of the video. Preserve the woman, her face, blonde hair, cream knit outfit, white boots, seated pose, brown leather seat, modern luxury high-speed train interior, panoramic windows",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088060516027785340",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088060516027785340",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088060516027785340.mp4"
+    }
   }
 ]

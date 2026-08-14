@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-52%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-56%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **52** |
-| Categories | **16** |
-| Preview Videos | **52** |
-| Last Updated | **2026-08-13** |
+| Total Prompts | **56** |
+| Categories | **17** |
+| Preview Videos | **56** |
+| Last Updated | **2026-08-14** |
 
 <a id="browse-by-category"></a>
 
@@ -123,6 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
+- [`Twitter Community`](#category-17): **4**
 
 <a id="all-prompts"></a>
 
@@ -1591,6 +1592,90 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 ▍Ambient Sound (Throughout the Film) - Only use real sounds from inside the old-style tram carriage: low rumble of wheels on tracks, slight carriage swaying sounds, grab rail collision sounds, door button small mechanical sounds, paper ticket friction sounds, fabric seat being touched sounds, shooter's soft exclamations and hurried footsteps - Hand-drawn animation sounds: very light chalk friction sounds, small scraping sounds on glass, soft electronic tremolo, short comical chirping sounds
 ```
 
+<a id="category-17"></a>
+
+### Twitter Community (4)
+
+### No. 1: Rusted Padlock Panic And Repair
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ManuAGI 🤖 - ( ManuIn )
+- **Language:** `tr`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088117082634469376/vid/avc1/2560x1440/Y0giKgqw9YDyOhJo.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt describing a rusted padlock restoration scene with dramatic elements like a seized keyhole and a panicked owner.
+
+#### Prompt
+
+```text
+Padlock buried in heavy rust, Keyhole completely seized, Owner watching in panic, Locksmith treating every tool
+```
+
+### No. 2: Times Square Transforms Into Impossible Architecture
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `tr`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088114005852188672/vid/avc1/2944x1248/oBz3kU52wwHQtdTE.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt for a photorealistic 15-second video showing Times Square at sunset transforming into impossible architecture.
+
+#### Prompt
+
+```text
+integrated_multimodal_description:  15-second, 16:9, ultra-photorealistic live-action epic Hollywood science-fiction sequence. Times Square, Manhattan at sunset. Begin as completely normal reality, then transform into enormous impossible architecture while
+```
+
+### No. 3: Elderly Man In Darkness Lights Match
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `tr`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088107491716403200/vid/avc1/2944x1248/3rjTbeAXUQbXGVs2.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A photorealistic magical realism scene starting in blackness, featuring an elderly man and a physically coherent visual transformation of a burning match.
+
+#### Prompt
+
+```text
+photorealistic live-action magical realism. Begin in absolute featureless blackness. An elderly man exists alone in the darkness. The visual transformation must remain physically coherent: the burning match appears to
+```
+
+### No. 4: Woman On High-Speed Train First Frame
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `tr`
+- **Video:** [View](https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2088058524995575808/vid/avc1/1376x768/sFxGMhHW4Fcjib7r.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+A prompt specifying the exact first video frame to preserve a blonde woman's appearance and a modern train interior.
+
+#### Prompt
+
+```text
+<Picture 1> is the EXACT first frame of the video. Preserve the woman, her face, blonde hair, cream knit outfit, white boots, seated pose, brown leather seat, modern luxury high-speed train interior, panoramic windows
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -1816,4 +1901,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-13.
+> This README is auto-generated. 2026-08-14.
