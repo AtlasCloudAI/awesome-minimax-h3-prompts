@@ -38,7 +38,7 @@
 
 MiniMax H3 is MiniMax's open, general-purpose multimodal video model. Instead of treating image, video and audio generation, editing and reference as separate tasks, H3 reads one multimodal context — text, images, video and sound together — and generates from it. Every output ships with native stereo audio.
 
-**Availability:** H3 is callable on Atlas Cloud today through three endpoints — [text-to-video](https://www.atlascloud.ai/models/minimax/h3/text-to-video), [image-to-video](https://www.atlascloud.ai/models/minimax/h3/image-to-video) and [reference-to-video](https://www.atlascloud.ai/models/minimax/h3/reference-to-video).
+**Availability:** H3 is callable on Atlas Cloud today through three endpoints — [text-to-video](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts), [image-to-video](https://www.atlascloud.ai/models/minimax/h3/image-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) and [reference-to-video](https://www.atlascloud.ai/models/minimax/h3/reference-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts).
 
 **Specs from the official H3 manual:** 4–15s output at 24 FPS with native stereo audio; 768p or 1440p (1440p recommended, 768p upscalable); aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16, or inherited from the input image in first/last-frame mode. Reference inputs: up to 9 images, up to 3 video clips (2–15s each, ≤15s total) and up to 3 audio clips (≤15s total, audio must accompany an image or video).
 

@@ -38,7 +38,7 @@
 
 MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、视频、音频的生成、编辑和参考当成彼此独立的任务，而是把文本、图片、视频和声音放进同一个多模态上下文里一并读取并生成，每条输出都自带原生立体声。
 
-**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。
+**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)。
 
 **取自 H3 官方手册的参数：** 输出 4–15 秒、24 FPS，自带原生立体声；768p 或 1440p（推荐 1440p，768p 可超分）；画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾帧模式下继承输入图的画幅。参考输入：最多 9 张图片、最多 3 段视频（每段 2–15 秒、合计 ≤15 秒）、最多 3 段音频（合计 ≤15 秒，音频必须与图片或视频同时提供）。
 

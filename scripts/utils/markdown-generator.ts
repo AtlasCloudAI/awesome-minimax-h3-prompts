@@ -92,7 +92,7 @@ const homeCopyEn: HomeCopy = {
     "MiniMax H3 is MiniMax's open, general-purpose multimodal video model. Instead of treating image, video and audio generation, editing and reference as separate tasks, H3 reads one multimodal context — text, images, video and sound together — and generates from it. Every output ships with native stereo audio.",
   promptGuide: "MiniMax H3 prompt guide",
   launchStatus:
-    "**Availability:** H3 is callable on Atlas Cloud today through three endpoints — [text-to-video](https://www.atlascloud.ai/models/minimax/h3/text-to-video), [image-to-video](https://www.atlascloud.ai/models/minimax/h3/image-to-video) and [reference-to-video](https://www.atlascloud.ai/models/minimax/h3/reference-to-video).",
+    "**Availability:** H3 is callable on Atlas Cloud today through three endpoints — [text-to-video](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts), [image-to-video](https://www.atlascloud.ai/models/minimax/h3/image-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) and [reference-to-video](https://www.atlascloud.ai/models/minimax/h3/reference-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts).",
   capabilityIntro:
     "**Specs from the official H3 manual:** 4–15s output at 24 FPS with native stereo audio; 768p or 1440p (1440p recommended, 768p upscalable); aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16, or inherited from the input image in first/last-frame mode. Reference inputs: up to 9 images, up to 3 video clips (2–15s each, ≤15s total) and up to 3 audio clips (≤15s total, audio must accompany an image or video).",
   availability:
@@ -138,7 +138,7 @@ const homeCopyZh: HomeCopy = {
     "MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、视频、音频的生成、编辑和参考当成彼此独立的任务，而是把文本、图片、视频和声音放进同一个多模态上下文里一并读取并生成，每条输出都自带原生立体声。",
   promptGuide: "MiniMax H3 提示词指南",
   launchStatus:
-    "**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。",
+    "**可用性：** H3 目前已可在 Atlas Cloud 上调用，共三个端点——[文生视频](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[图生视频](https://www.atlascloud.ai/models/minimax/h3/image-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[参考生视频](https://www.atlascloud.ai/models/minimax/h3/reference-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)。",
   capabilityIntro:
     "**取自 H3 官方手册的参数：** 输出 4–15 秒、24 FPS，自带原生立体声；768p 或 1440p（推荐 1440p，768p 可超分）；画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾帧模式下继承输入图的画幅。参考输入：最多 9 张图片、最多 3 段视频（每段 2–15 秒、合计 ≤15 秒）、最多 3 段音频（合计 ≤15 秒，音频必须与图片或视频同时提供）。",
   referenceBinding: "**参考绑定：** 明确每张图片、每段视频或音频分别控制什么。",
@@ -182,7 +182,7 @@ const homeCopyZhTw: HomeCopy = {
     "MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、影片、音訊的生成、編輯和參考當成彼此獨立的任務，而是把文字、圖片、影片和聲音放進同一個多模態上下文裡一併讀取並生成，每條輸出都自帶原生立體聲。",
   promptGuide: "MiniMax H3 提示詞指南",
   launchStatus:
-    "**可用性：** H3 目前已可在 Atlas Cloud 上呼叫，共三個端點——[文生影片](https://www.atlascloud.ai/models/minimax/h3/text-to-video)、[圖生影片](https://www.atlascloud.ai/models/minimax/h3/image-to-video)、[參考生影片](https://www.atlascloud.ai/models/minimax/h3/reference-to-video)。",
+    "**可用性：** H3 目前已可在 Atlas Cloud 上呼叫，共三個端點——[文生影片](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[圖生影片](https://www.atlascloud.ai/models/minimax/h3/image-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)、[參考生影片](https://www.atlascloud.ai/models/minimax/h3/reference-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts)。",
   capabilityIntro:
     "**取自 H3 官方手冊的參數：** 輸出 4–15 秒、24 FPS，自帶原生立體聲；768p 或 1440p（推薦 1440p，768p 可超分）；畫幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16，首尾幀模式下繼承輸入圖的畫幅。參考輸入：最多 9 張圖片、最多 3 段影片（每段 2–15 秒、合計 ≤15 秒）、最多 3 段音訊（合計 ≤15 秒，音訊必須與圖片或影片同時提供）。",
   referenceBinding: "**參考綁定：** 明確每張圖片、每段影片或音訊分別控制什麼。",

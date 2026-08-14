@@ -1,7 +1,7 @@
 # MiniMax H3 官方提示词指南
 
 > 摘自 MiniMax 官方《MiniMax H3 模型 - 使用手册》第四章「如何更好地使用 H3」。
-> 配套 100+ 官方案例见本仓库 README;可在 [Atlas Cloud](https://www.atlascloud.ai/models/minimax/h3/text-to-video) 直接运行。
+> 配套 100+ 官方案例见本仓库 README;可在 [Atlas Cloud](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) 直接运行。
 
 
 ### 撰写提示词的友好建议：
