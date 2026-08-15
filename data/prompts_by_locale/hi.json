@@ -1077,5 +1077,29 @@
       "images": [],
       "video": "media/minimax-h3/x_2088060516027785340.mp4"
     }
+  },
+  {
+    "id": "x_2088312253288255649",
+    "sort_order": 62,
+    "title": "साइबरपंक होलोग्राम विश्लेषण दृश्य",
+    "description": "एक उच्च-तकनीकी कमरे में एक टैबलेट लिए हुए महिला का, एक पूर्ण आकार के होलोग्राफिक चित्र के चारों ओर घूमते हुए, एक फोटो-यथार्थवादी विज्ञान-कथा दृश्य।",
+    "prompt": "integrated_multimodal_description: photorealistic dark cyberpunk sci-fi sequence. A woman holds a futuristic tablet while slowly walking around a life-size holographic human figure projected upright in the center of a dark high-tech room.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088312253288255649.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088312253288255649",
+    "language": "hi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088312253288255649",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088312253288255649.mp4"
+    }
   }
 ]
