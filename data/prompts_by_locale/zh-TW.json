@@ -1101,5 +1101,101 @@
       "images": [],
       "video": "media/minimax-h3/x_2088312253288255649.mp4"
     }
+  },
+  {
+    "id": "x_2088748418646659170",
+    "sort_order": 64,
+    "title": "IMAX 級無間斷攝影機飛行",
+    "description": "一個用於描述連續、不可能的攝影機飛行序列的提示，具有 IMAX 級規模、極致真實感與自然日出光線。",
+    "prompt": "ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088748418646659170",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088748418646659170",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088748418646659170.mp4"
+    }
+  },
+  {
+    "id": "x_2088722061334315469",
+    "sort_order": 67,
+    "title": "雨後屋頂冷色調旋轉",
+    "description": "一個描述雨後屋頂上緩慢旋轉視角的影片提示，採用冷色調。",
+    "prompt": "A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088722061334315469",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088722061334315469",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088722061334315469.mp4"
+    }
+  },
+  {
+    "id": "x_2088719828253118512",
+    "sort_order": 68,
+    "title": "巷弄中的自動販賣機燈光",
+    "description": "一個影片提示，描述由自動販賣機照亮的場景，使用廣角鏡頭拍攝、色彩飽和，並帶有風吹髮絲的細節。",
+    "prompt": "The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088719828253118512",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088719828253118512",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088719828253118512.mp4"
+    }
+  },
+  {
+    "id": "x_2088656489724731558",
+    "sort_order": 69,
+    "title": "電影感推進與搖攝（使用 Arri Alexa）",
+    "description": "一個使用 ARRI Alexa 65 攝影機與 85mm 鏡頭拍攝的電影感肖像鏡頭，包含緩慢推進與輕柔的弧形搖攝。",
+    "prompt": "Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4",
+    "author_name": "PixelAIGC",
+    "source_platform": "x",
+    "source_link": "https://x.com/PixelAigc/status/2088656489724731558",
+    "language": "zh-TW",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088656489724731558",
+      "x_author_handle": "PixelAigc",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088656489724731558.mp4"
+    }
   }
 ]

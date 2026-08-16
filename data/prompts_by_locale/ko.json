@@ -1101,5 +1101,101 @@
       "images": [],
       "video": "media/minimax-h3/x_2088312253288255649.mp4"
     }
+  },
+  {
+    "id": "x_2088748418646659170",
+    "sort_order": 64,
+    "title": "아이맥스 규모의 끊김 없는 카메라 비행",
+    "description": "아이맥스 규모, 극사실주의, 자연스러운 일출 조명이 특징인 연속적이고 불가능한 카메라 비행 시퀀스를 위한 프롬프트입니다.",
+    "prompt": "ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088748418646659170",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088748418646659170",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088748418646659170.mp4"
+    }
+  },
+  {
+    "id": "x_2088722061334315469",
+    "sort_order": 67,
+    "title": "비 온 뒤 옥상의 쿨 톤 회전",
+    "description": "비가 온 후 쿨 톤으로 물든 옥상에서 서서히 회전하는 뷰를 담은 영상을 위한 설명적 프롬프트입니다.",
+    "prompt": "A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088722061334315469",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088722061334315469",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088722061334315469.mp4"
+    }
+  },
+  {
+    "id": "x_2088719828253118512",
+    "sort_order": 68,
+    "title": "골목길의 자판기 불빛",
+    "description": "자판기 불빛에 비친 장면을 와이드 렌즈와 채도 높은 색감으로 촬영하고, 바람에 흩날리는 머리카락이 특징인 영상 프롬프트입니다.",
+    "prompt": "The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088719828253118512",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088719828253118512",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088719828253118512.mp4"
+    }
+  },
+  {
+    "id": "x_2088656489724731558",
+    "sort_order": 69,
+    "title": "아리 알렉사로 촬영한 시네마틱 푸시인 팬",
+    "description": "ARRI Alexa 65 카메라와 85mm 렌즈로 촬영한 시네마틱 포트레이트 샷으로, 느린 푸시인과 부드러운 팬 아크가 특징입니다.",
+    "prompt": "Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4",
+    "author_name": "PixelAIGC",
+    "source_platform": "x",
+    "source_link": "https://x.com/PixelAigc/status/2088656489724731558",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088656489724731558",
+      "x_author_handle": "PixelAigc",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088656489724731558.mp4"
+    }
   }
 ]

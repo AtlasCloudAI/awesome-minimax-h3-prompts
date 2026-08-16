@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-57%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-61%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **57** |
+| 提示詞總數 | **61** |
 | 分類數 | **17** |
-| 預覽影片數 | **57** |
-| 最後更新 | **2026-08-15** |
+| 預覽影片數 | **61** |
+| 最後更新 | **2026-08-16** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **5**
+- [`Twitter Community`](#category-17): **9**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (5)
+### Twitter Community (9)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -1693,6 +1693,86 @@ A prompt specifying the exact first video frame to preserve a blonde woman's app
 
 ```text
 integrated_multimodal_description: photorealistic dark cyberpunk sci-fi sequence. A woman holds a futuristic tablet while slowly walking around a life-size holographic human figure projected upright in the center of a dark high-tech room.
+```
+
+### No. 6: IMAX 級無間斷攝影機飛行
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於描述連續、不可能的攝影機飛行序列的提示，具有 IMAX 級規模、極致真實感與自然日出光線。
+
+#### 提示詞
+
+```text
+ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight
+```
+
+### No. 7: 雨後屋頂冷色調旋轉
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Saki Noire
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個描述雨後屋頂上緩慢旋轉視角的影片提示，採用冷色調。
+
+#### 提示詞
+
+```text
+A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.
+```
+
+### No. 8: 巷弄中的自動販賣機燈光
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Saki Noire
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個影片提示，描述由自動販賣機照亮的場景，使用廣角鏡頭拍攝、色彩飽和，並帶有風吹髮絲的細節。
+
+#### 提示詞
+
+```text
+The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.
+```
+
+### No. 9: 電影感推進與搖攝（使用 Arri Alexa）
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** PixelAIGC
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個使用 ARRI Alexa 65 攝影機與 85mm 鏡頭拍攝的電影感肖像鏡頭，包含緩慢推進與輕柔的弧形搖攝。
+
+#### 提示詞
+
+```text
+Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc
 ```
 
 <a id="featured-prompts"></a>
@@ -1920,4 +2000,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-15.
+> 此 README 為自動生成。 2026-08-16.

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-57%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-61%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **57** |
+| 提示词总数 | **61** |
 | 分类数 | **17** |
-| 预览视频数 | **57** |
-| 最后更新 | **2026-08-15** |
+| 预览视频数 | **61** |
+| 最后更新 | **2026-08-16** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **5**
+- [`Twitter Community`](#category-17): **9**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (5)
+### Twitter Community (9)
 
 ### No. 1: 生锈挂锁的恐慌与修复
 
@@ -1693,6 +1693,86 @@ photorealistic live-action magical realism. Begin in absolute featureless blackn
 
 ```text
 integrated_multimodal_description: photorealistic dark cyberpunk sci-fi sequence. A woman holds a futuristic tablet while slowly walking around a life-size holographic human figure projected upright in the center of a dark high-tech room.
+```
+
+### No. 6: IMAX级不间断飞行镜头
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FoldingEnd A.I.
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段描述连续、不可能实现的摄像机飞行序列的提示，具有IMAX级规模、极致真实感和自然的日出光照。
+
+#### 提示词
+
+```text
+ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight
+```
+
+### No. 7: 雨后屋顶冷色调旋转
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Saki Noire
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段描述雨后屋顶上缓慢旋转视角视频的提示，带有冷色调。
+
+#### 提示词
+
+```text
+A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.
+```
+
+### No. 8: 小巷中的自动售货机灯光
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Saki Noire
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段视频提示，描述由自动售货机照亮的场景，使用广角镜头和饱和色彩拍摄，并带有发丝随风飘动的细节。
+
+#### 提示词
+
+```text
+The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.
+```
+
+### No. 9: ARRI Alexa电影级推镜与摇摄
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** PixelAIGC
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段使用ARRI Alexa 65摄影机和85mm镜头拍摄的电影级肖像镜头，包含缓慢推近和轻柔的弧形摇摄。
+
+#### 提示词
+
+```text
+Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc
 ```
 
 <a id="featured-prompts"></a>
@@ -1920,4 +2000,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-15.
+> 此 README 为自动生成。 2026-08-16.

@@ -1101,5 +1101,101 @@
       "images": [],
       "video": "media/minimax-h3/x_2088312253288255649.mp4"
     }
+  },
+  {
+    "id": "x_2088748418646659170",
+    "sort_order": 64,
+    "title": "Chuyến Bay Liên Tục Của Máy Quay Ở Tỷ Lệ Imax",
+    "description": "Một gợi ý cho một cảnh quay bay liên tục, bất khả thi của máy quay với tỷ lệ IMAX, độ chân thực cực cao và ánh sáng bình minh tự nhiên.",
+    "prompt": "ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4",
+    "author_name": "FoldingEnd A.I.",
+    "source_platform": "x",
+    "source_link": "https://x.com/EndFolding79421/status/2088748418646659170",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088748418646659170",
+      "x_author_handle": "EndFolding79421",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088748418646659170.mp4"
+    }
+  },
+  {
+    "id": "x_2088722061334315469",
+    "sort_order": 67,
+    "title": "Cảnh Quay Xoay Chậm Trên Mái Nhà Với Tông Mát Sau Cơn Mưa",
+    "description": "Một gợi ý mô tả cho video cảnh quay xoay chậm trên một mái nhà với tông màu mát lạnh sau cơn mưa.",
+    "prompt": "A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088722061334315469",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088722061334315469",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088722061334315469.mp4"
+    }
+  },
+  {
+    "id": "x_2088719828253118512",
+    "sort_order": 68,
+    "title": "Ánh Sáng Từ Máy Bán Hàng Tự Động Trong Hẻm",
+    "description": "Một gợi ý video mô tả cảnh được chiếu sáng bởi máy bán hàng tự động, quay bằng ống kính góc rộng với màu sắc bão hòa, có gió thổi qua mái tóc.",
+    "prompt": "The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4",
+    "author_name": "Saki Noire",
+    "source_platform": "x",
+    "source_link": "https://x.com/SakiNoire/status/2088719828253118512",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088719828253118512",
+      "x_author_handle": "SakiNoire",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088719828253118512.mp4"
+    }
+  },
+  {
+    "id": "x_2088656489724731558",
+    "sort_order": 69,
+    "title": "Cảnh Quay Đẩy Vào Và Quét Pan Điện Ảnh Với Arri Alexa",
+    "description": "Cảnh quay chân dung điện ảnh với máy ARRI Alexa 65 và ống kính 85mm, có cảnh đẩy vào chậm và đường quét pan nhẹ nhàng theo hình cung.",
+    "prompt": "Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4",
+    "author_name": "PixelAIGC",
+    "source_platform": "x",
+    "source_link": "https://x.com/PixelAigc/status/2088656489724731558",
+    "language": "vi",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2088656489724731558",
+      "x_author_handle": "PixelAigc",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2088656489724731558.mp4"
+    }
   }
 ]

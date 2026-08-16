@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-57%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-61%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **57** |
+| Total Prompts | **61** |
 | Categories | **17** |
-| Preview Videos | **57** |
-| Last Updated | **2026-08-15** |
+| Preview Videos | **61** |
+| Last Updated | **2026-08-16** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **5**
+- [`Twitter Community`](#category-17): **9**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (5)
+### Twitter Community (9)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -1694,6 +1694,86 @@ A prompt specifying the exact first video frame to preserve a blonde woman's app
 
 ```text
 integrated_multimodal_description: photorealistic dark cyberpunk sci-fi sequence. A woman holds a futuristic tablet while slowly walking around a life-size holographic human figure projected upright in the center of a dark high-tech room.
+```
+
+### No. 6: आईमैक्स-स्केल अनवरत कैमरा उड़ान
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088748418646659170.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+आईमैक्स स्केल, अत्यधिक यथार्थवाद और प्राकृतिक सूर्योदय प्रकाश के साथ एक निरंतर, असंभव-कैमरा उड़ान अनुक्रम के लिए एक प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+ultra-photorealistic IMAX-scale continuous impossible-camera sequence. 16:9 widescreen. Extreme realism, enormous sense of scale, physically convincing motion and natural sunrise lighting. The entire journey must feel like ONE uninterrupted camera flight
+```
+
+### No. 7: बारिश के बाद छत पर शीतल टोन मोड़
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Saki Noire
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088722061334315469.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+बारिश के बाद शीतल टोन में छत पर धीरे-धीरे घूमते दृश्य के वीडियो के लिए एक वर्णनात्मक प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+A rooftop, after the rain had stopped. Wide shot, cool tones. I turned around slowly, because that is how it should be done. The skyline was never in my reference image. It was written.
+```
+
+### No. 8: गली में वेंडिंग मशीन की रोशनी
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Saki Noire
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088719828253118512.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+वेंडिंग मशीनों से रोशन एक दृश्य का वर्णन करने वाला वीडियो प्रॉम्प्ट, जो चौड़े लेंस और संतृप्त रंगों के साथ शूट किया गया है, जिसमें बालों में हवा का प्रभाव दिखाया गया है।
+
+#### Prompt
+
+```text
+The vending machines were the only light I had. Wide lens, saturated. Wind in my hair, on purpose. One reference image, 16 minutes. The alley wasn't in it.
+```
+
+### No. 9: सिनेमाई पुश-इन पैन एआरआरआई एलेक्सा के साथ
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** PixelAIGC
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2088656489724731558.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+एआरआरआई एलेक्सा 65 और 85mm लेंस के साथ एक सिनेमाई पोर्ट्रेट शॉट, जिसमें धीमी पुश-इन और कोमल पैनिंग आर्क शामिल है।
+
+#### Prompt
+
+```text
+Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc
 ```
 
 <a id="featured-prompts"></a>
@@ -1921,4 +2001,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-15.
+> This README is auto-generated. 2026-08-16.
