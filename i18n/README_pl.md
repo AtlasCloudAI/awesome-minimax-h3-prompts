@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-61%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-62%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **61** |
+| Total Prompts | **62** |
 | Categories | **17** |
-| Preview Videos | **61** |
-| Last Updated | **2026-08-16** |
+| Preview Videos | **62** |
+| Last Updated | **2026-08-17** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **9**
+- [`Twitter Community`](#category-17): **10**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (9)
+### Twitter Community (10)
 
 ### No. 1: Panika i Naprawa Zardzewiałego Kłódki
 
@@ -1774,6 +1774,29 @@ Filmowe ujęcie portretowe wykonane kamerą ARRI Alexa 65 z obiektywem 85mm, prz
 
 ```text
 Cinematic shot, ARRI Alexa 65, 85mm portrait lens; the camera slowly pushes in while gently panning in an arc
+```
+
+### No. 10: Niebieski Ptaszek Niesie Świecące Nasionko do Doniczki
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Hemanth
+- **Language:** `pl`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089032084484714609.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089032084484714609.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Krótki opis scenariusza na film w świetlistym, cyfrowym stylu gwaszu, opowiadający o malutkim niebieskim ptaszku.
+
+#### Prompt
+
+```text
+Video Style: Luminous Digital Gouache
+Short Story: A tiny blue bird finds a glowing seed after the rain.
+It carries it across quiet rooftops to an empty flowerpot.
+One small
 ```
 
 <a id="featured-prompts"></a>
@@ -2001,4 +2024,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-16.
+> This README is auto-generated. 2026-08-17.
