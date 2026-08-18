@@ -1221,5 +1221,105 @@
       "images": [],
       "video": "media/minimax-h3/x_2089032084484714609.mp4"
     }
+  },
+  {
+    "id": "x_2089561742426984731",
+    "sort_order": 73,
+    "title": "废墟宫殿中的火焰巨龙",
+    "description": "一个用于生成视频的提示：一条巨大的、体表有发光裂纹的喷火巨龙，在宫殿废墟中潜行。",
+    "prompt": "Fire-Breathing Dragon in a Broken Palace**  A colossal fire-breathing dragon with obsidian-black scales streaked by glowing molten cracks stalks through the ruins of a",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4",
+    "author_name": "Mr Farman Ai",
+    "source_platform": "x",
+    "source_link": "https://x.com/mr_farman_ai/status/2089561742426984731",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089561742426984731",
+      "x_author_handle": "mr_farman_ai",
+      "confidence": "medium",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089559137726431420",
+    "sort_order": 75,
+    "title": "伤口处理师照料疲惫拳手",
+    "description": "一个描述15秒拳击场景的提示：一位精疲力尽、受伤的拳击手正在接受伤口处理师的照料。",
+    "prompt": "One eye swollen. Brow split. Fighter completely exhausted. Then the cutman goes to work… Swab → Ice → Pressure → Seal → Bell",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4",
+    "author_name": "ManuAGI 🤖 - ( ManuIn )",
+    "source_platform": "x",
+    "source_link": "https://x.com/ManuAGI01/status/2089559137726431420",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089559137726431420",
+      "x_author_handle": "ManuAGI01",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089548707754918165",
+    "sort_order": 78,
+    "title": "造型师为紧张新娘做准备",
+    "description": "一个用于生成15秒视频的提示：展示新娘从头发凌乱、素面朝天的状态，到最后惊艳亮相的转变过程。",
+    "prompt": "Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout → Waves → Makeup → Veil → Final Reveal",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4",
+    "author_name": "ManuAGI 🤖 - ( ManuIn )",
+    "source_platform": "x",
+    "source_link": "https://x.com/ManuAGI01/status/2089548707754918165",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089548707754918165",
+      "x_author_handle": "ManuAGI01",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089543867356070137",
+    "sort_order": 79,
+    "title": "现代温馨客厅场景",
+    "description": "一个用于生成视频的提示：制作一段21秒、9:16竖屏、超写实电影质感的视频，展现一个明亮、温暖、采用现代米色调的客厅。",
+    "prompt": "生成一段21秒、9:16竖屏、超真实电影级视频。\n【场景】\n明亮温馨的现代米色客厅。\n白色布艺沙发、原木边柜、绿植盆栽、编织地毯、落地窗透进柔和自然光。\n暖米色调，干净明亮，轻微景深，高清写实质感。",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4",
+    "author_name": "Modengsir AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ModengSir/status/2089543867356070137",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089543867356070137",
+      "x_author_handle": "ModengSir",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089468678073172056",
+    "sort_order": 84,
+    "title": "展柜中的奢华腕表微距特写",
+    "description": "一个用于制作高级商业视频的提示：以微距细节展示一款奢华腕表的摆轮。",
+    "prompt": "integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4",
+    "author_name": "Filschics",
+    "source_platform": "x",
+    "source_link": "https://x.com/MathisYanis/status/2089468678073172056",
+    "language": "zh",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089468678073172056",
+      "x_author_handle": "MathisYanis",
+      "confidence": "low",
+      "needs_preview": true
+    }
   }
 ]

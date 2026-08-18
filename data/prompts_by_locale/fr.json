@@ -1221,5 +1221,105 @@
       "images": [],
       "video": "media/minimax-h3/x_2089032084484714609.mp4"
     }
+  },
+  {
+    "id": "x_2089561742426984731",
+    "sort_order": 73,
+    "title": "Dragon de feu dans un palais en ruine",
+    "description": "Une instruction pour générer une vidéo d'un colossal dragon cracheur de feu, aux fissures lumineuses, se déplaçant dans les ruines d'un palais.",
+    "prompt": "Fire-Breathing Dragon in a Broken Palace**  A colossal fire-breathing dragon with obsidian-black scales streaked by glowing molten cracks stalks through the ruins of a",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4",
+    "author_name": "Mr Farman Ai",
+    "source_platform": "x",
+    "source_link": "https://x.com/mr_farman_ai/status/2089561742426984731",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089561742426984731",
+      "x_author_handle": "mr_farman_ai",
+      "confidence": "medium",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089559137726431420",
+    "sort_order": 75,
+    "title": "Soigneur traitant un boxeur épuisé",
+    "description": "Une instruction décrivant une scène de boxe de 15 secondes où un combattant épuisé et blessé reçoit des soins d'un soigneur.",
+    "prompt": "One eye swollen. Brow split. Fighter completely exhausted. Then the cutman goes to work… Swab → Ice → Pressure → Seal → Bell",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4",
+    "author_name": "ManuAGI 🤖 - ( ManuIn )",
+    "source_platform": "x",
+    "source_link": "https://x.com/ManuAGI01/status/2089559137726431420",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089559137726431420",
+      "x_author_handle": "ManuAGI01",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089548707754918165",
+    "sort_order": 78,
+    "title": "Styliste préparant une mariée nerveuse",
+    "description": "Une instruction pour une vidéo de 15 secondes montrant la transformation d'une mariée, des cheveux en désordre et visage nu à la révélation finale.",
+    "prompt": "Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout → Waves → Makeup → Veil → Final Reveal",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4",
+    "author_name": "ManuAGI 🤖 - ( ManuIn )",
+    "source_platform": "x",
+    "source_link": "https://x.com/ManuAGI01/status/2089548707754918165",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089548707754918165",
+      "x_author_handle": "ManuAGI01",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089543867356070137",
+    "sort_order": 79,
+    "title": "Scène de salon moderne et cosy",
+    "description": "Une instruction pour générer une vidéo cinématographique hyper-réaliste de 21 secondes, au format vertical 9:16, d'un salon moderne beige, lumineux et chaleureux.",
+    "prompt": "生成一段21秒、9:16竖屏、超真实电影级视频。\n【场景】\n明亮温馨的现代米色客厅。\n白色布艺沙发、原木边柜、绿植盆栽、编织地毯、落地窗透进柔和自然光。\n暖米色调，干净明亮，轻微景深，高清写实质感。",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4",
+    "author_name": "Modengsir AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ModengSir/status/2089543867356070137",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089543867356070137",
+      "x_author_handle": "ModengSir",
+      "confidence": "low",
+      "needs_preview": true
+    }
+  },
+  {
+    "id": "x_2089468678073172056",
+    "sort_order": 84,
+    "title": "Gros plan sur une montre de luxe dans une vitrine d'exposition",
+    "description": "Une instruction pour une vidéo commerciale premium montrant en détail macro le balancier d'une montre de luxe.",
+    "prompt": "integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel",
+    "category": "Twitter Community",
+    "video_url": "https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4",
+    "author_name": "Filschics",
+    "source_platform": "x",
+    "source_link": "https://x.com/MathisYanis/status/2089468678073172056",
+    "language": "fr",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089468678073172056",
+      "x_author_handle": "MathisYanis",
+      "confidence": "low",
+      "needs_preview": true
+    }
   }
 ]

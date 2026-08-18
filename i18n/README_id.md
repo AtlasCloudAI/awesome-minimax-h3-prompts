@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-62%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **62** |
+| Total Prompts | **67** |
 | Categories | **17** |
-| Preview Videos | **62** |
-| Last Updated | **2026-08-17** |
+| Preview Videos | **67** |
+| Last Updated | **2026-08-18** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **10**
+- [`Twitter Community`](#category-17): **15**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (10)
+### Twitter Community (15)
 
 ### No. 1: Panik dan Perbaikan Gembok Berkarat
 
@@ -1797,6 +1797,110 @@ Video Style: Luminous Digital Gouache
 Short Story: A tiny blue bird finds a glowing seed after the rain.
 It carries it across quiet rooftops to an empty flowerpot.
 One small
+```
+
+### No. 11: Naga Api di Istana Reruntuhan
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Mr Farman Ai
+- **Language:** `id`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Sebuah prompt untuk menghasilkan video naga raksasa yang menyemburkan api dengan retakan bercahaya, merayap melalui reruntuhan istana.
+
+#### Prompt
+
+```text
+Fire-Breathing Dragon in a Broken Palace**  A colossal fire-breathing dragon with obsidian-black scales streaked by glowing molten cracks stalks through the ruins of a
+```
+
+### No. 12: Cutman Merawat Petinju yang Kelelahan
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ManuAGI 🤖 - ( ManuIn )
+- **Language:** `id`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Sebuah prompt yang menggambarkan adegan tinju 15 detik di mana seorang petinju yang kelelahan dan terluka menerima perawatan dari cutman.
+
+#### Prompt
+
+```text
+One eye swollen. Brow split. Fighter completely exhausted. Then the cutman goes to work… Swab → Ice → Pressure → Seal → Bell
+```
+
+### No. 13: Penata Gaya Mempersiapkan Pengantin yang Gugup
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ManuAGI 🤖 - ( ManuIn )
+- **Language:** `id`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Sebuah prompt untuk video 15 detik yang menunjukkan transformasi seorang pengantin dari rambut acak-acakan dan wajah polos hingga penampilan akhir yang terungkap.
+
+#### Prompt
+
+```text
+Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout → Waves → Makeup → Veil → Final Reveal
+```
+
+### No. 14: Adegan Ruang Tamu Modern yang Nyaman
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Modengsir AI
+- **Language:** `id`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Sebuah prompt untuk menghasilkan video sinematik hiper-realistis vertikal 9:16 berdurasi 21 detik, menampilkan ruang tamu modern berwarna krem yang terang dan hangat.
+
+#### Prompt
+
+```text
+生成一段21秒、9:16竖屏、超真实电影级视频。
+【场景】
+明亮温馨的现代米色客厅。
+白色布艺沙发、原木边柜、绿植盆栽、编织地毯、落地窗透进柔和自然光。
+暖米色调，干净明亮，轻微景深，高清写实质感。
+```
+
+### No. 15: Shot Makro Jam Tangan Mewah dalam Kotak Pameran
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Filschics
+- **Language:** `id`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Sebuah prompt untuk video komersial premium yang menampilkan detail makro dari roda keseimbangan sebuah jam tangan mewah.
+
+#### Prompt
+
+```text
+integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
 <a id="featured-prompts"></a>
@@ -2024,4 +2128,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-17.
+> This README is auto-generated. 2026-08-18.

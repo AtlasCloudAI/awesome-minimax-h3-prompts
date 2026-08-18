@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-62%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **62** |
+| Total Prompts | **67** |
 | Categories | **17** |
-| Preview Videos | **62** |
-| Last Updated | **2026-08-17** |
+| Preview Videos | **67** |
+| Last Updated | **2026-08-18** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **10**
+- [`Twitter Community`](#category-17): **15**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (10)
+### Twitter Community (15)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -1797,6 +1797,110 @@ Video Style: Luminous Digital Gouache
 Short Story: A tiny blue bird finds a glowing seed after the rain.
 It carries it across quiet rooftops to an empty flowerpot.
 One small
+```
+
+### No. 11: 폐허가 된 궁전의 화룡
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Mr Farman Ai
+- **Language:** `ko`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+빛나는 균열이 있는 거대한 화염을 뿜는 용이 궁전 폐허를 배회하는 영상을 생성하기 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+Fire-Breathing Dragon in a Broken Palace**  A colossal fire-breathing dragon with obsidian-black scales streaked by glowing molten cracks stalks through the ruins of a
+```
+
+### No. 12: 지친 파이터를 치료하는 컷맨
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ManuAGI 🤖 - ( ManuIn )
+- **Language:** `ko`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+지치고 부상당한 파이터가 컷맨으로부터 치료를 받는 15초 권투 장면을 묘사하는 프롬프트입니다.
+
+#### Prompt
+
+```text
+One eye swollen. Brow split. Fighter completely exhausted. Then the cutman goes to work… Swab → Ice → Pressure → Seal → Bell
+```
+
+### No. 13: 긴장한 신부를 준비시키는 스타일리스트
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ManuAGI 🤖 - ( ManuIn )
+- **Language:** `ko`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+엉킨 머리와 맨얼굴의 신부가 최종 모습으로 드러나는 변신을 보여주는 15초 영상용 프롬프트입니다.
+
+#### Prompt
+
+```text
+Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout → Waves → Makeup → Veil → Final Reveal
+```
+
+### No. 14: 모던하고 아늑한 거실 풍경
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Modengsir AI
+- **Language:** `ko`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+밝고 따뜻한 현대적인 베이지색 거실의 21초, 9:16 세로 비율, 초현실적인 시네마틱 영상을 생성하기 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+生成一段21秒、9:16竖屏、超真实电影级视频。
+【场景】
+明亮温馨的现代米色客厅。
+白色布艺沙发、原木边柜、绿植盆栽、编织地毯、落地窗透进柔和自然光。
+暖米色调，干净明亮，轻微景深，高清写实质感。
+```
+
+### No. 15: 전시 케이스 속 럭셔리 워치 매크로 샷
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Filschics
+- **Language:** `ko`
+- **Video:** [View](https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+럭셔리 워치의 밸런스 휠을 매크로 디테일로 담은 프리미엄 광고 영상용 프롬프트입니다.
+
+#### Prompt
+
+```text
+integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
 <a id="featured-prompts"></a>
@@ -2024,4 +2128,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-17.
+> This README is auto-generated. 2026-08-18.

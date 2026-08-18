@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-62%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **62** |
+| 提示词总数 | **67** |
 | 分类数 | **17** |
-| 预览视频数 | **62** |
-| 最后更新 | **2026-08-17** |
+| 预览视频数 | **67** |
+| 最后更新 | **2026-08-18** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **10**
+- [`Twitter Community`](#category-17): **15**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (10)
+### Twitter Community (15)
 
 ### No. 1: 生锈挂锁的恐慌与修复
 
@@ -1796,6 +1796,110 @@ Video Style: Luminous Digital Gouache
 Short Story: A tiny blue bird finds a glowing seed after the rain.
 It carries it across quiet rooftops to an empty flowerpot.
 One small
+```
+
+### No. 11: 废墟宫殿中的火焰巨龙
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Mr Farman Ai
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089561602404274176/vid/avc1/2560x1440/-Q0YU1pY3xwQsZWz.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成视频的提示：一条巨大的、体表有发光裂纹的喷火巨龙，在宫殿废墟中潜行。
+
+#### 提示词
+
+```text
+Fire-Breathing Dragon in a Broken Palace**  A colossal fire-breathing dragon with obsidian-black scales streaked by glowing molten cracks stalks through the ruins of a
+```
+
+### No. 12: 伤口处理师照料疲惫拳手
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** ManuAGI 🤖 - ( ManuIn )
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089558528839262208/vid/avc1/2560x1440/AZHA0_0C1UTi3ATe.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个描述15秒拳击场景的提示：一位精疲力尽、受伤的拳击手正在接受伤口处理师的照料。
+
+#### 提示词
+
+```text
+One eye swollen. Brow split. Fighter completely exhausted. Then the cutman goes to work… Swab → Ice → Pressure → Seal → Bell
+```
+
+### No. 13: 造型师为紧张新娘做准备
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** ManuAGI 🤖 - ( ManuIn )
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089548062595395584/vid/avc1/2560x1440/R6k5lV7LOje-tCe7.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成15秒视频的提示：展示新娘从头发凌乱、素面朝天的状态，到最后惊艳亮相的转变过程。
+
+#### 提示词
+
+```text
+Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout → Waves → Makeup → Veil → Final Reveal
+```
+
+### No. 14: 现代温馨客厅场景
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Modengsir AI
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089542671430041600/vid/avc1/480x864/7eWDmymlYI4OE-eC.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成视频的提示：制作一段21秒、9:16竖屏、超写实电影质感的视频，展现一个明亮、温暖、采用现代米色调的客厅。
+
+#### 提示词
+
+```text
+生成一段21秒、9:16竖屏、超真实电影级视频。
+【场景】
+明亮温馨的现代米色客厅。
+白色布艺沙发、原木边柜、绿植盆栽、编织地毯、落地窗透进柔和自然光。
+暖米色调，干净明亮，轻微景深，高清写实质感。
+```
+
+### No. 15: 展柜中的奢华腕表微距特写
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Filschics
+- **语言:** `zh`
+- **视频:** [查看](https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2089468371540549633/vid/avc1/2544x1456/WY5dLgd295oPlJRG.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于制作高级商业视频的提示：以微距细节展示一款奢华腕表的摆轮。
+
+#### 提示词
+
+```text
+integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
 <a id="featured-prompts"></a>
@@ -2023,4 +2127,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-17.
+> 此 README 为自动生成。 2026-08-18.
