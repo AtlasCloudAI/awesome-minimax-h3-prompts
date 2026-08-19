@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **67** |
+| Total Prompts | **72** |
 | Categories | **17** |
-| Preview Videos | **67** |
-| Last Updated | **2026-08-18** |
+| Preview Videos | **72** |
+| Last Updated | **2026-08-19** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **15**
+- [`Twitter Community`](#category-17): **20**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (15)
+### Twitter Community (20)
 
 ### No. 1: Hoảng Loạn Và Sửa Chữa Ổ Khóa Rỉ Sét
 
@@ -1903,6 +1903,110 @@ Một gợi ý cho video quảng cáo cao cấp về bánh xe cân bằng của 
 integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
+### No. 16: Vlog Thể Hình Cô Gái Chân Thực Như Ảnh Chụp
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Modengsir AI
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một gợi ý để tạo video vlog thể hình dọc 9:16, dài 12 giây, chân thực như ảnh chụp với các cảnh cắt nhanh và kết cấu chi tiết.
+
+#### Prompt
+
+```text
+健身girl vlog视频
+
+【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理
+【时长】12秒
+【比例】9:16竖屏
+```
+
+### No. 17: Video Điện Ảnh Nữ Vũ Công Ba Lê Trong Sảnh Gothic
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Talia
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một gợi ý cho video chân thực như ảnh chụp về một nữ vũ công ba lê múa trong sảnh đường Gothic được thắp sáng bằng nến, có cửa sổ kính màu.
+
+#### Prompt
+
+```text
+A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and
+```
+
+### No. 18: Cảnh Quay Điện Ảnh Biến Hình Xe Hơi Thành Bộ Giáp Cơ Khí
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Iqra Saifi
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một cảnh quay điện ảnh về một chiếc xe thể thao màu đen đang biến hình thành bộ giáp cơ khí trong khi lao xuống con đường ướt át được chiếu sáng bởi đèn neon.
+
+#### Prompt
+
+```text
+A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.
+```
+
+### No. 19: Cảnh Tĩnh Người Phụ Nữ Trang Phục Ruy Băng Trắng
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FuguAI
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một gợi ý video mô tả một phụ nữ trẻ với kiểu tóc và trang phục cụ thể, cùng hướng dẫn giữ nguyên bố cục ban đầu.
+
+#### Prompt
+
+```text
+Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves
+```
+
+### No. 20: Màn Tiết Lộ Mùa Hè Với Ly Nước Lấp Lánh Của Người Giao Hàng
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Hemanth
+- **Language:** `vi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một gợi ý cho quảng cáo có sự xuất hiện của một người giao hàng tại một thị trấn châu Âu đầy nắng, đỉnh điểm là màn tiết lộ sản phẩm mùa hè rực rỡ.
+
+#### Prompt
+
+```text
+A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2128,4 +2232,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-18.
+> This README is auto-generated. 2026-08-19.

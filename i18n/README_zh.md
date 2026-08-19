@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **67** |
+| 提示词总数 | **72** |
 | 分类数 | **17** |
-| 预览视频数 | **67** |
-| 最后更新 | **2026-08-18** |
+| 预览视频数 | **72** |
+| 最后更新 | **2026-08-19** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **15**
+- [`Twitter Community`](#category-17): **20**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (15)
+### Twitter Community (20)
 
 ### No. 1: 生锈挂锁的恐慌与修复
 
@@ -1902,6 +1902,110 @@ Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout
 integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
+### No. 16: 写实健身女孩Vlog
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Modengsir AI
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成12秒、9:16竖屏、写实风格健身Vlog视频的提示，包含快速剪辑和细腻的纹理细节。
+
+#### 提示词
+
+```text
+健身girl vlog视频
+
+【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理
+【时长】12秒
+【比例】9:16竖屏
+```
+
+### No. 17: 哥特大厅芭蕾舞者电影感视频
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Talia
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于生成电影感视频的提示，描绘一位芭蕾舞者在烛光摇曳的哥特式大厅中，伴着彩色玻璃窗翩翩起舞。
+
+#### 提示词
+
+```text
+A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and
+```
+
+### No. 18: 汽车变机甲电影感镜头
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Iqra Saifi
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个电影感镜头提示，描述一辆黑色跑车在霓虹闪烁的湿滑街道上疾驰时，变身为机甲战衣的过程。
+
+#### 提示词
+
+```text
+A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.
+```
+
+### No. 19: 白丝带装扮女子静态场景
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FuguAI
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个视频提示，描述一位拥有特定发型和白色丝带装扮的年轻女子，并指示保持初始构图不变。
+
+#### 提示词
+
+```text
+Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves
+```
+
+### No. 20: 骑手闪亮饮品夏日揭幕
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Hemanth
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个商业广告提示，描绘一位配送骑手在阳光明媚的欧洲小镇，最终迎来一款明亮的夏日产品揭幕。
+
+#### 提示词
+
+```text
+A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精选提示词
@@ -2127,4 +2231,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-18.
+> 此 README 为自动生成。 2026-08-19.

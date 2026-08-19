@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-67%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **67** |
+| Total Prompts | **72** |
 | Categories | **17** |
-| Preview Videos | **67** |
-| Last Updated | **2026-08-18** |
+| Preview Videos | **72** |
+| Last Updated | **2026-08-19** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **15**
+- [`Twitter Community`](#category-17): **20**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (15)
+### Twitter Community (20)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -1903,6 +1903,110 @@ Messy hair. Bare face. Nervous bride. One ultra-focused stylist. Then… Blowout
 integrated_multimodal_description: [Shot 1] Premium commercial live-action, vertical framing, macro lens. An open exhibition caseback of a luxury automatic watch rests on black brushed steel under a single hard key light. The balance wheel
 ```
 
+### No. 16: 사실주의 피트니스 걸 브이로그
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Modengsir AI
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+빠른 컷과 디테일한 텍스처가 돋보이는 12초 길이의 9:16 세로 비율, 사실주의 피트니스 브이로그 영상 생성을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+健身girl vlog视频
+
+【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理
+【时长】12秒
+【比例】9:16竖屏
+```
+
+### No. 17: 고딕 홀의 발레리나 시네마틱 영상
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Talia
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+촛불이 밝힌 고딕 홀과 스테인드글라스 창문 앞에서 춤추는 발레리나의 사실주의 영상을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and
+```
+
+### No. 18: 자동차에서 메카로 변형하는 시네마틱 샷
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Iqra Saifi
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+네온 불이 비치는 젖은 거리를 질주하는 검은색 스포츠카가 메카 슈트로 변형하는 시네마틱 샷을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.
+```
+
+### No. 19: 하얀 리본 의상을 입은 여성의 정적 장면
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FuguAI
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+특정 헤어스타일과 의상을 한 젊은 여성을 묘사하며, 초기 구도를 유지하도록 지시하는 영상 프롬프트입니다.
+
+#### Prompt
+
+```text
+Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves
+```
+
+### No. 20: 라이더의 반짝이는 음료와 여름의 공개
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Hemanth
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+햇살 가득한 유럽 마을에서 배달 라이더가 등장하는 광고 영상으로, 밝은 여름 제품의 공개로 절정을 이루는 프롬프트입니다.
+
+#### Prompt
+
+```text
+A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2128,4 +2232,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-18.
+> This README is auto-generated. 2026-08-19.

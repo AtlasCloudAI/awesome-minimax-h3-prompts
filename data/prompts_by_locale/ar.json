@@ -1321,5 +1321,125 @@
       "confidence": "low",
       "needs_preview": true
     }
+  },
+  {
+    "id": "x_2089872722000269726",
+    "sort_order": 89,
+    "title": "فيديو مدونة واقعي لفتاة اللياقة البدنية",
+    "description": "موجه لإنشاء فيديو واقعي مدته 12 ثانية، بنسبة رأسية 9:16، لمدونة لياقة بدنية مع تقطيع سريع وملمس تفصيلي.",
+    "prompt": "健身girl vlog视频\n\n【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理\n【时长】12秒\n【比例】9:16竖屏",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4",
+    "author_name": "Modengsir AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ModengSir/status/2089872722000269726",
+    "language": "ar",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089872722000269726",
+      "x_author_handle": "ModengSir",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089872722000269726.mp4"
+    }
+  },
+  {
+    "id": "x_2089805804908036453",
+    "sort_order": 94,
+    "title": "فيديو سينمائي لراقصة باليه في قاعة قوطية",
+    "description": "موجه لإنشاء فيديو واقعي لراقصة باليه ترقص في قاعة قوطية مضاءة بالشموع مع نافذة زجاج ملون.",
+    "prompt": "A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4",
+    "author_name": "Talia",
+    "source_platform": "x",
+    "source_link": "https://x.com/TaliaAariz/status/2089805804908036453",
+    "language": "ar",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089805804908036453",
+      "x_author_handle": "TaliaAariz",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089805804908036453.mp4"
+    }
+  },
+  {
+    "id": "x_2089782588210852101",
+    "sort_order": 100,
+    "title": "لقطة سينمائية لتحول سيارة إلى بدلة ميكا",
+    "description": "لقطة سينمائية لسيارة رياضية سوداء تتحول إلى بدلة ميكا أثناء سرعتها في شارع مبلل مضاء بأضواء النيون.",
+    "prompt": "A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4",
+    "author_name": "Iqra Saifi",
+    "source_platform": "x",
+    "source_link": "https://x.com/IqrasaifiAI/status/2089782588210852101",
+    "language": "ar",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089782588210852101",
+      "x_author_handle": "IqrasaifiAI",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089782588210852101.mp4"
+    }
+  },
+  {
+    "id": "x_2089760726558646370",
+    "sort_order": 102,
+    "title": "مشهد ثابت لامرأة ترتدي ملابس بشريط أبيض",
+    "description": "موجه فيديو يصف امرأة شابة بتسريحة شعر وملابس محددة، مع تعليمات للاحتفاظ بالتركيب الأولي للمشهد.",
+    "prompt": "Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4",
+    "author_name": "FuguAI",
+    "source_platform": "x",
+    "source_link": "https://x.com/IFritzler8344/status/2089760726558646370",
+    "language": "ar",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089760726558646370",
+      "x_author_handle": "IFritzler8344",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089760726558646370.mp4"
+    }
+  },
+  {
+    "id": "x_2089720132591624539",
+    "sort_order": 104,
+    "title": "كشف صيفي لمشروب متألق لسائق دراجة",
+    "description": "موجه لإعلان تجاري يظهر سائق توصيل في بلدة أوروبية مشمسة، يتوج بكشف صيفي مشرق عن المنتج.",
+    "prompt": "A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4",
+    "author_name": "Hemanth",
+    "source_platform": "x",
+    "source_link": "https://x.com/hmetouch/status/2089720132591624539",
+    "language": "ar",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089720132591624539",
+      "x_author_handle": "hmetouch",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089720132591624539.mp4"
+    }
   }
 ]

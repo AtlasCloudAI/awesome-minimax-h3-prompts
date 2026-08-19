@@ -1321,5 +1321,125 @@
       "confidence": "low",
       "needs_preview": true
     }
+  },
+  {
+    "id": "x_2089872722000269726",
+    "sort_order": 89,
+    "title": "วิดีโอบล็อกสาวฟิตเนสสมจริงระดับภาพถ่าย",
+    "description": "พรอมต์สำหรับสร้างวิดีโอแนววิดีโอบล็อกฟิตเนสสมจริงระดับภาพถ่าย ความยาว 12 วินาที แนวตั้งอัตราส่วน 9:16 มีการตัดต่อเร็วและรายละเอียดพื้นผิวชัดเจน",
+    "prompt": "健身girl vlog视频\n\n【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理\n【时长】12秒\n【比例】9:16竖屏",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4",
+    "author_name": "Modengsir AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ModengSir/status/2089872722000269726",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089872722000269726",
+      "x_author_handle": "ModengSir",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089872722000269726.mp4"
+    }
+  },
+  {
+    "id": "x_2089805804908036453",
+    "sort_order": 94,
+    "title": "วิดีโอภาพยนตร์นักบัลเล่ต์ในห้องโถงกอธิค",
+    "description": "พรอมต์สำหรับสร้างวิดีโอสมจริงระดับภาพถ่ายของนักบัลเล่ต์กำลังเต้นรำในห้องโถงกอธิคที่มีแสงเทียนและหน้าต่างกระจกสี",
+    "prompt": "A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4",
+    "author_name": "Talia",
+    "source_platform": "x",
+    "source_link": "https://x.com/TaliaAariz/status/2089805804908036453",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089805804908036453",
+      "x_author_handle": "TaliaAariz",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089805804908036453.mp4"
+    }
+  },
+  {
+    "id": "x_2089782588210852101",
+    "sort_order": 100,
+    "title": "ช็อตภาพยนตร์รถแปลงร่างเป็นเมค้า",
+    "description": "ช็อตภาพยนตร์ของรถสปอร์ตสีดำกำลังแปลงร่างเป็นชุดเมค้าในขณะที่วิ่งลงมาบนถนนเปียกที่มีแสงนีออนส่องสว่าง",
+    "prompt": "A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4",
+    "author_name": "Iqra Saifi",
+    "source_platform": "x",
+    "source_link": "https://x.com/IqrasaifiAI/status/2089782588210852101",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089782588210852101",
+      "x_author_handle": "IqrasaifiAI",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089782588210852101.mp4"
+    }
+  },
+  {
+    "id": "x_2089760726558646370",
+    "sort_order": 102,
+    "title": "ฉากคงที่หญิงสาวในชุดริบบิ้นสีขาว",
+    "description": "พรอมต์วิดีโอที่อธิบายหญิงสาวทรงผมและชุดเฉพาะ พร้อมคำแนะนำให้รักษาองค์ประกอบภาพเริ่มต้นไว้",
+    "prompt": "Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4",
+    "author_name": "FuguAI",
+    "source_platform": "x",
+    "source_link": "https://x.com/IFritzler8344/status/2089760726558646370",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089760726558646370",
+      "x_author_handle": "IFritzler8344",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089760726558646370.mp4"
+    }
+  },
+  {
+    "id": "x_2089720132591624539",
+    "sort_order": 104,
+    "title": "การเปิดเผยเครื่องดื่มแวววาวของไรเดอร์ในฤดูร้อน",
+    "description": "พรอมต์สำหรับโฆษณาที่มีนักส่งของในเมืองยุโรปที่เต็มไปด้วยแสงแดด สุดท้ายเปิดเผยผลิตภัณฑ์ฤดูร้อนที่สดใส",
+    "prompt": "A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4",
+    "author_name": "Hemanth",
+    "source_platform": "x",
+    "source_link": "https://x.com/hmetouch/status/2089720132591624539",
+    "language": "th",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089720132591624539",
+      "x_author_handle": "hmetouch",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089720132591624539.mp4"
+    }
   }
 ]

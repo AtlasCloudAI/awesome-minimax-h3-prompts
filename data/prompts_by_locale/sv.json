@@ -1321,5 +1321,125 @@
       "confidence": "low",
       "needs_preview": true
     }
+  },
+  {
+    "id": "x_2089872722000269726",
+    "sort_order": 89,
+    "title": "Fotorealistisk Fitness Tjeffilmsblogg",
+    "description": "En prompt för att generera en 12-sekunders, 9:16 vertikal, fotorealistisk fitnessvloggvideo med snabba klipp och detaljerade texturer.",
+    "prompt": "健身girl vlog视频\n\n【风格】真人写实健身房训练短片（Photorealistic Fitness Video），高密度卡点剪辑（Beat-synced Rapid Cuts），运动广告质感，真实力量与器械物理反馈，4K高清，自然皮肤、汗水与布料纹理\n【时长】12秒\n【比例】9:16竖屏",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089872722000269726.mp4",
+    "author_name": "Modengsir AI",
+    "source_platform": "x",
+    "source_link": "https://x.com/ModengSir/status/2089872722000269726",
+    "language": "sv",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089872722000269726",
+      "x_author_handle": "ModengSir",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089872722000269726.mp4"
+    }
+  },
+  {
+    "id": "x_2089805804908036453",
+    "sort_order": 94,
+    "title": "Ballerina i Gotisk Sal Cinematisk Video",
+    "description": "En prompt för en fotorealistisk video av en ballerina som dansar i en gotisk sal upplyst av ljus från stearinljus, med ett glasmålarfönster.",
+    "prompt": "A cinematic, photorealistic video of an elegant ballerina dancing inside a grandiose gothic hall illuminated by warm candlelight and a glowing full moon visible through a massive stained-glass arch window. She wears a magnificent dark blue and",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089805804908036453.mp4",
+    "author_name": "Talia",
+    "source_platform": "x",
+    "source_link": "https://x.com/TaliaAariz/status/2089805804908036453",
+    "language": "sv",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089805804908036453",
+      "x_author_handle": "TaliaAariz",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089805804908036453.mp4"
+    }
+  },
+  {
+    "id": "x_2089782588210852101",
+    "sort_order": 100,
+    "title": "Bil till Mecha-transformation Cinematiskt Skott",
+    "description": "Ett cinematiskt skott av en svart sportbil som förvandlas till en mechadrätt medan den kör fort på en neonupplyst, våt gata.",
+    "prompt": "A continuous, cinematic tracking shot of a sleek, midnight black sports car with glowing neon cyan trim speeding down a wet, neon-lit city street at night. The car seamlessly transforms into a towering, fully articulated mecha suit while maintaining forward momentum, with mechanical parts unfolding and reassembling in a fluid, dynamic motion. The scene is rendered in a hyper-realistic, detailed style with motion blur, lens flares, and reflections on the wet asphalt.",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089782588210852101.mp4",
+    "author_name": "Iqra Saifi",
+    "source_platform": "x",
+    "source_link": "https://x.com/IqrasaifiAI/status/2089782588210852101",
+    "language": "sv",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089782588210852101",
+      "x_author_handle": "IqrasaifiAI",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089782588210852101.mp4"
+    }
+  },
+  {
+    "id": "x_2089760726558646370",
+    "sort_order": 102,
+    "title": "Kvinna i Vit Banddräkt Statisk Scen",
+    "description": "En videoprompt som beskriver en ung kvinna med en specifik frisyr och outfit, med instruktioner att hålla den initiala kompositionen.",
+    "prompt": "Use the first frame exactly as the opening composition and hold its world for the entire clip: a young woman with long black hair pulled into a high ponytail and a blunt fringe, wearing a white torn-ribbon outfit with long sleeves",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089760726558646370.mp4",
+    "author_name": "FuguAI",
+    "source_platform": "x",
+    "source_link": "https://x.com/IFritzler8344/status/2089760726558646370",
+    "language": "sv",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089760726558646370",
+      "x_author_handle": "IFritzler8344",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089760726558646370.mp4"
+    }
+  },
+  {
+    "id": "x_2089720132591624539",
+    "sort_order": 104,
+    "title": "Budets Glittrande Dryck Sommaravslöjande",
+    "description": "En prompt för en reklamfilm med en budbärare i en solig europeisk stad, som kulminerar i ett ljust sommarproduktavslöjande.",
+    "prompt": "A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2089720132591624539.mp4",
+    "author_name": "Hemanth",
+    "source_platform": "x",
+    "source_link": "https://x.com/hmetouch/status/2089720132591624539",
+    "language": "sv",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2089720132591624539",
+      "x_author_handle": "hmetouch",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2089720132591624539.mp4"
+    }
   }
 ]
