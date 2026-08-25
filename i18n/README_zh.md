@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [浏览提示词](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-CN) | [提交提示词](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [获取 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **72** |
+| 提示词总数 | **81** |
 | 分类数 | **17** |
-| 预览视频数 | **72** |
-| 最后更新 | **2026-08-24** |
+| 预览视频数 | **81** |
+| 最后更新 | **2026-08-25** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模态视频模型。它不把图像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **20**
+- [`Twitter Community`](#category-17): **29**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (20)
+### Twitter Community (29)
 
 ### No. 1: 生锈挂锁的恐慌与修复
 
@@ -2006,6 +2006,186 @@ Use the first frame exactly as the opening composition and hold its world for th
 A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
 ```
 
+### No. 21: 女仆咖啡厅偶像的第一人称视角
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Prompt Models Studio
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段第一人称视角视频，展现一位年轻的日本偶像在女仆咖啡厅中微笑。
+
+#### 提示词
+
+```text
+This video is a first-person point of view, we are looking at a Japanese 22 year-old idol woman holding plates in a cute maid cafe standing in front of us, smiling. She has perfect very smooth clean beautiful skin.
+```
+
+### No. 22: 六幕定格动画《降世神通》
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** nonameoasis
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作定格动画视频的提示，要求使用微缩模型和实体特效来描绘安昂的故事。
+
+#### 提示词
+
+```text
+Six scenes. One clay world built and burned and rebuilt by hand. The Legend of Aang — told entirely through claymation figures, miniature scale models, practical fire, and a narrator who already knows how it ends.
+```
+
+### No. 23: 细节考究的中国剑
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FlyAIgh
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个具体描述中国剑的提示，要求钢制剑身、青铜剑格和深红色剑穗，并明确禁止能量剑刃。
+
+#### 提示词
+
+```text
+The prompt banned a pure energy blade. It specified a Chinese jian: straight, double-edged, bronze cloud-pattern guard, dark red tassel.
+```
+
+### No. 24: 密集日式动漫动态图形视频
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** goldwing
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作密集、精致的18秒日式动漫动态图形视频的提示，需参考指定风格。
+
+#### 提示词
+
+```text
+Create an extremely dense, highly sophisticated 18-second Japanese anime motion-graphics video. Use the supplied reference video as a visual and editing reference. The goal is NOT to reproduce the reference literally.
+```
+
+### No. 25: 分层构图的动态动漫图形
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** goldwing
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段18秒的动漫动态图形视频，旨在模仿复杂的Adobe After Effects合成效果。
+
+#### 提示词
+
+```text
+Create an extremely dynamic 18-second Japanese anime motion-graphics video inspired by the reference video. The video should look like a sophisticated Adobe After Effects composition made from many independent 2D and 2.5D layers,
+```
+
+### No. 26: 从原子到宇宙的未来主义旅程
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** FoldingEnd A.I.
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作连续、高端动态图形序列的提示，要求从原子镜头拉远至宇宙。
+
+#### 提示词
+
+```text
+integrated_multimodal_description:    Create a spectacular high-end futuristic 3D motion-graphics journey from a single atom to the vast universe.  CORE CONCEPT:  ONE continuous camera pullback through increasingly enormous scales:  ATOM → MOLECULE → CELL
+```
+
+### No. 27: 哥特风格女子的业余智能手机照片
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Prompt Models Studio
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作业余风格智能手机照片的提示，要求拍摄图书馆中一位哥特风格女子，采用柔光和低角度。
+
+#### 提示词
+
+```text
+photo d'amateur prise au smartphone, qualité médiocre, lumière douce de bibliothèque. contre-plongée, vue d'en bas, cadrage des cuisses à la tête, jeune femme gothique aux longs cheveux noirs attachés en couette, peau pâle, maquillage sombre, lèvres
+```
+
+### No. 28: 黑色背景的精品产品发布影片
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Feyber
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作15秒横屏视频的提示，要求黑色背景、影棚灯光、缓慢旋转的特写镜头，风格模仿产品发布影片。
+
+#### 提示词
+
+```text
+Create a 15-second, 16:9 landscape video that fully captures the visual language of a premium new-product launch film: a pure black background, studio-quality lighting, ultra-slow rotating close-ups, oversized minimalist
+```
+
+### No. 29: 埃隆·马斯克深夜探访霓虹美食市场
+
+- **分类:** `Twitter Community`
+- **来源:** `x`
+- **作者:** Shara I Ai Video Creator
+- **语言:** `zh`
+- **视频:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一个用于创作视频场景的提示，要求描绘埃隆·马斯克在蒸汽弥漫、霓虹灯闪烁的繁华夜市中探索。
+
+#### 提示词
+
+```text
+Elon explores a late-night food market through crowds, steam, neon signs, close-up
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精选提示词
@@ -2231,4 +2411,4 @@ npx tsc --noEmit
 
 > 所有提示词仅用于学习、整理和检索。如有内容需要移除，请提交 issue。
 
-> 此 README 为自动生成。 2026-08-24.
+> 此 README 为自动生成。 2026-08-25.

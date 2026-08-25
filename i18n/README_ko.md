@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **72** |
+| Total Prompts | **81** |
 | Categories | **17** |
-| Preview Videos | **72** |
-| Last Updated | **2026-08-24** |
+| Preview Videos | **81** |
+| Last Updated | **2026-08-25** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **20**
+- [`Twitter Community`](#category-17): **29**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (20)
+### Twitter Community (29)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2007,6 +2007,186 @@ Use the first frame exactly as the opening composition and hold its world for th
 A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
 ```
 
+### No. 21: 메이드 카페 아이돌의 일인칭 시점
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+메이드 카페에서 웃고 있는 젊은 일본 아이돌의 일인칭 시점 영상.
+
+#### Prompt
+
+```text
+This video is a first-person point of view, we are looking at a Japanese 22 year-old idol woman holding plates in a cute maid cafe standing in front of us, smiling. She has perfect very smooth clean beautiful skin.
+```
+
+### No. 22: 여섯 장면으로 보는 클레이메이션 '아바타 아앙의 전설'
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** nonameoasis
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+미니어처 모델과 실사 특수효과를 사용해 아앙의 이야기를 묘사하는 클레이메이션 영상 프롬프트.
+
+#### Prompt
+
+```text
+Six scenes. One clay world built and burned and rebuilt by hand. The Legend of Aang — told entirely through claymation figures, miniature scale models, practical fire, and a narrator who already knows how it ends.
+```
+
+### No. 23: 세부 사항이 명시된 중국식 검(劍)
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FlyAIgh
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+강철 칼날, 청동 검집, 진홍색 술이 달린 중국식 검(劍)을 명시하고, 에너지 블레이드는 배제하는 프롬프트.
+
+#### Prompt
+
+```text
+The prompt banned a pure energy blade. It specified a Chinese jian: straight, double-edged, bronze cloud-pattern guard, dark red tassel.
+```
+
+### No. 24: 고밀도 일본 애니메이션 모션 그래픽 영상
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+스타일 참고 자료를 사용해 고밀도이고 정교한 18초 분량의 일본 애니메이션 모션 그래픽 영상을 제작하기 위한 프롬프트.
+
+#### Prompt
+
+```text
+Create an extremely dense, highly sophisticated 18-second Japanese anime motion-graphics video. Use the supplied reference video as a visual and editing reference. The goal is NOT to reproduce the reference literally.
+```
+
+### No. 25: 레이어드 컴포지션의 다이내믹 애니메이션 모션 그래픽
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+복잡한 Adobe After Effects 컴포지션을 연상시키는 18초 분량의 애니메이션 모션 그래픽 영상.
+
+#### Prompt
+
+```text
+Create an extremely dynamic 18-second Japanese anime motion-graphics video inspired by the reference video. The video should look like a sophisticated Adobe After Effects composition made from many independent 2D and 2.5D layers,
+```
+
+### No. 26: 원자에서 우주까지의 미래적 여정
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+원자에서 우주까지 연속적으로 줌 아웃하는 하이엔드 모션 그래픽 시퀀스를 제작하기 위한 프롬프트.
+
+#### Prompt
+
+```text
+integrated_multimodal_description:    Create a spectacular high-end futuristic 3D motion-graphics journey from a single atom to the vast universe.  CORE CONCEPT:  ONE continuous camera pullback through increasingly enormous scales:  ATOM → MOLECULE → CELL
+```
+
+### No. 27: 고딕 스타일 여성의 아마추어 스마트폰 사진
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+부드러운 조명과 로우앵글 샷으로 도서관에 있는 고딕 스타일 여성을 아마추어 스타일의 스마트폰 사진으로 찍는 프롬프트.
+
+#### Prompt
+
+```text
+photo d'amateur prise au smartphone, qualité médiocre, lumière douce de bibliothèque. contre-plongée, vue d'en bas, cadrage des cuisses à la tête, jeune femme gothique aux longs cheveux noirs attachés en couette, peau pâle, maquillage sombre, lèvres
+```
+
+### No. 28: 블랙 배경의 프리미엄 제품 런칭 필름
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Feyber
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+블랙 배경, 스튜디오 조명, 느리게 회전하는 클로즈업 샷으로 제품 런칭 필름 스타일의 15초 가로 화면 영상을 제작하기 위한 프롬프트.
+
+#### Prompt
+
+```text
+Create a 15-second, 16:9 landscape video that fully captures the visual language of a premium new-product launch film: a pure black background, studio-quality lighting, ultra-slow rotating close-ups, oversized minimalist
+```
+
+### No. 29: 네온 불야성의 음식 시장을 거니는 일론 머스크
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Shara I Ai Video Creator
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+북적이고 김 서리는 네온 사인이 빛나는 야시장을 탐험하는 일론 머스크를 묘사한 영상 장면 프롬프트.
+
+#### Prompt
+
+```text
+Elon explores a late-night food market through crowds, steam, neon signs, close-up
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2232,4 +2412,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-24.
+> This README is auto-generated. 2026-08-25.

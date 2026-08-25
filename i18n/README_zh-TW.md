@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **72** |
+| 提示詞總數 | **81** |
 | 分類數 | **17** |
-| 預覽影片數 | **72** |
-| 最後更新 | **2026-08-24** |
+| 預覽影片數 | **81** |
+| 最後更新 | **2026-08-25** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **20**
+- [`Twitter Community`](#category-17): **29**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (20)
+### Twitter Community (29)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2006,6 +2006,186 @@ Use the first frame exactly as the opening composition and hold its world for th
 A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
 ```
 
+### No. 21: 女僕咖啡廳偶像的第一人稱視角
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段以第一人稱視角拍攝的影片，內容是一位年輕的日本偶像在女僕咖啡廳中微笑。
+
+#### 提示詞
+
+```text
+This video is a first-person point of view, we are looking at a Japanese 22 year-old idol woman holding plates in a cute maid cafe standing in front of us, smiling. She has perfect very smooth clean beautiful skin.
+```
+
+### No. 22: 六幕安傳奇黏土動畫
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** nonameoasis
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作黏土動畫影片的提示，該影片將使用微縮模型和實體特效來描繪安的故事。
+
+#### 提示詞
+
+```text
+Six scenes. One clay world built and burned and rebuilt by hand. The Legend of Aang — told entirely through claymation figures, miniature scale models, practical fire, and a narrator who already knows how it ends.
+```
+
+### No. 23: 細節明確的中國劍
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FlyAIgh
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個詳細指定中國劍的提示，要求鋼製劍身、青銅劍格和深紅色劍穗，並明確禁止能量劍刃。
+
+#### 提示詞
+
+```text
+The prompt banned a pure energy blade. It specified a Chinese jian: straight, double-edged, bronze cloud-pattern guard, dark red tassel.
+```
+
+### No. 24: 密集日式動畫動態圖形影片
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** goldwing
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作一段密集、精緻的18秒日式動畫動態圖形影片的提示，並使用參考來定義風格。
+
+#### 提示詞
+
+```text
+Create an extremely dense, highly sophisticated 18-second Japanese anime motion-graphics video. Use the supplied reference video as a visual and editing reference. The goal is NOT to reproduce the reference literally.
+```
+
+### No. 25: 具層次構圖的動態動畫動態圖形
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** goldwing
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一段18秒的動畫動態圖形影片，設計成類似複雜的Adobe After Effects合成作品。
+
+#### 提示詞
+
+```text
+Create an extremely dynamic 18-second Japanese anime motion-graphics video inspired by the reference video. The video should look like a sophisticated Adobe After Effects composition made from many independent 2D and 2.5D layers,
+```
+
+### No. 26: 從原子到宇宙的未來主義旅程
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作連續、高階動態圖形序列的提示，內容是從一個原子縮放到整個宇宙。
+
+#### 提示詞
+
+```text
+integrated_multimodal_description:    Create a spectacular high-end futuristic 3D motion-graphics journey from a single atom to the vast universe.  CORE CONCEPT:  ONE continuous camera pullback through increasingly enormous scales:  ATOM → MOLECULE → CELL
+```
+
+### No. 27: 哥德風格女子的業餘智能手機照片
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作業餘風格智能手機照片的提示，內容是在圖書館中，以柔和光線和低角度拍攝一位哥德風格女子。
+
+#### 提示詞
+
+```text
+photo d'amateur prise au smartphone, qualité médiocre, lumière douce de bibliothèque. contre-plongée, vue d'en bas, cadrage des cuisses à la tête, jeune femme gothique aux longs cheveux noirs attachés en couette, peau pâle, maquillage sombre, lèvres
+```
+
+### No. 28: 黑色背景的高級產品發布影片
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Feyber
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作15秒橫向影片的提示，具有黑色背景、影棚燈光以及緩慢旋轉的特寫鏡頭，風格類似產品發布影片。
+
+#### 提示詞
+
+```text
+Create a 15-second, 16:9 landscape video that fully captures the visual language of a premium new-product launch film: a pure black background, studio-quality lighting, ultra-slow rotating close-ups, oversized minimalist
+```
+
+### No. 29: 伊隆·馬斯克在深夜霓虹美食市集
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Shara I Ai Video Creator
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作影片場景的提示，描繪伊隆·馬斯克在一個熱鬧、蒸汽瀰漫且霓虹招牌閃爍的夜市中探索。
+
+#### 提示詞
+
+```text
+Elon explores a late-night food market through crowds, steam, neon signs, close-up
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -2231,4 +2411,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-24.
+> 此 README 為自動生成。 2026-08-25.

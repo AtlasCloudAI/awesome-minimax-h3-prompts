@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-72%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **72** |
+| Total Prompts | **81** |
 | Categories | **17** |
-| Preview Videos | **72** |
-| Last Updated | **2026-08-24** |
+| Preview Videos | **81** |
+| Last Updated | **2026-08-25** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **20**
+- [`Twitter Community`](#category-17): **29**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (20)
+### Twitter Community (29)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2007,6 +2007,186 @@ Use the first frame exactly as the opening composition and hold its world for th
 A delivery rider races through a sunny European hill town, arrives at the market square, opens a sparkling lemon drink, and turns the whole moment into a bright summer product reveal. European adventure comic art
 ```
 
+### No. 21: मेड कैफ़े आइडल का फर्स्ट-पर्सन व्यू
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092096880830476616.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+मेड कैफ़े में मुस्कुराती एक युवा जापानी आइडल का फर्स्ट-पर्सन परिप्रेक्ष्य वाला वीडियो।
+
+#### Prompt
+
+```text
+This video is a first-person point of view, we are looking at a Japanese 22 year-old idol woman holding plates in a cute maid cafe standing in front of us, smiling. She has perfect very smooth clean beautiful skin.
+```
+
+### No. 22: छह दृश्यों में आंग की क्लेमेशन कथा
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** nonameoasis
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092085969042149507.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+मिनिएचर मॉडल और प्रैक्टिकल इफेक्ट्स का उपयोग करते हुए आंग की कहानी को दर्शाने वाले एक क्लेमेशन वीडियो के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+Six scenes. One clay world built and burned and rebuilt by hand. The Legend of Aang — told entirely through claymation figures, miniature scale models, practical fire, and a narrator who already knows how it ends.
+```
+
+### No. 23: विशिष्ट विवरणों के साथ चीनी जियान तलवार
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FlyAIgh
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092080462198084003.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+स्टील ब्लेड, कांस्य गार्ड और गहरे लाल लटकन वाली एक चीनी जियान तलवार को निर्दिष्ट करने वाला प्रॉम्प्ट, जो ऊर्जा ब्लेड पर स्पष्ट प्रतिबंध लगाता है।
+
+#### Prompt
+
+```text
+The prompt banned a pure energy blade. It specified a Chinese jian: straight, double-edged, bronze cloud-pattern guard, dark red tassel.
+```
+
+### No. 24: घने जापानी एनीमे मोशन ग्राफिक्स वीडियो
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092053560989270489.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+शैली के लिए एक संदर्भ का उपयोग करते हुए एक घने, परिष्कृत 18-सेकंड के जापानी एनीमे मोशन-ग्राफिक्स वीडियो बनाने के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+Create an extremely dense, highly sophisticated 18-second Japanese anime motion-graphics video. Use the supplied reference video as a visual and editing reference. The goal is NOT to reproduce the reference literally.
+```
+
+### No. 25: स्तरित कंपोजिशन के साथ डायनामिक एनीमे मोशन ग्राफिक्स
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092021677756686800.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+एक जटिल Adobe After Effects कंपोजिशन जैसा दिखने के लिए डिज़ाइन किया गया 18-सेकंड का एनीमे मोशन-ग्राफिक्स वीडियो।
+
+#### Prompt
+
+```text
+Create an extremely dynamic 18-second Japanese anime motion-graphics video inspired by the reference video. The video should look like a sophisticated Adobe After Effects composition made from many independent 2D and 2.5D layers,
+```
+
+### No. 26: परमाणु से ब्रह्मांड तक की भविष्यवादी यात्रा
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091983483623424272.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+एक परमाणु से ब्रह्मांड तक ज़ूम आउट करते हुए एक निरंतर, हाई-एंड मोशन ग्राफिक्स अनुक्रम बनाने के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+integrated_multimodal_description:    Create a spectacular high-end futuristic 3D motion-graphics journey from a single atom to the vast universe.  CORE CONCEPT:  ONE continuous camera pullback through increasingly enormous scales:  ATOM → MOLECULE → CELL
+```
+
+### No. 27: गोथिक महिला की शौकिया स्मार्टफोन तस्वीर
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091959726817034399.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+नरम रोशनी और लो-एंगल शॉट के साथ एक पुस्तकालय में गोथिक महिला की शौकिया-शैली की स्मार्टफोन तस्वीर के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+photo d'amateur prise au smartphone, qualité médiocre, lumière douce de bibliothèque. contre-plongée, vue d'en bas, cadrage des cuisses à la tête, jeune femme gothique aux longs cheveux noirs attachés en couette, peau pâle, maquillage sombre, lèvres
+```
+
+### No. 28: काले बैकग्राउंड के साथ प्रीमियम प्रोडक्ट लॉन्च फिल्म
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Feyber
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091940776125030545.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+एक प्रोडक्ट लॉन्च फिल्म की शैली में काले बैकग्राउंड, स्टूडियो लाइटिंग और धीमे घूमते क्लोज-अप शॉट्स के साथ 15-सेकंड का लैंडस्केप वीडियो बनाने के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+Create a 15-second, 16:9 landscape video that fully captures the visual language of a premium new-product launch film: a pure black background, studio-quality lighting, ultra-slow rotating close-ups, oversized minimalist
+```
+
+### No. 29: देर रात के नियोन फूड मार्केट में एलन मस्क
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Shara I Ai Video Creator
+- **Language:** `hi`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2091930301140447672.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+एलन मस्क को नियोन साइनों वाले एक हलचल भरे, भाप से भरे नाइट मार्केट की खोज करते हुए दर्शाने वाले वीडियो सीन के लिए प्रॉम्प्ट।
+
+#### Prompt
+
+```text
+Elon explores a late-night food market through crowds, steam, neon signs, close-up
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2232,4 +2412,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-24.
+> This README is auto-generated. 2026-08-25.
