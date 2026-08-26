@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-92%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **81** |
+| Total Prompts | **92** |
 | Categories | **17** |
-| Preview Videos | **81** |
-| Last Updated | **2026-08-25** |
+| Preview Videos | **92** |
+| Last Updated | **2026-08-26** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **29**
+- [`Twitter Community`](#category-17): **40**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (29)
+### Twitter Community (40)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2187,6 +2187,231 @@ Create a 15-second, 16:9 landscape video that fully captures the visual language
 Elon explores a late-night food market through crowds, steam, neon signs, close-up
 ```
 
+### No. 30: 고속 K-팝 패션 뮤직비디오와 키네틱 타이포그래피
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Ima Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+고급스러운 광고 스타일과 키네틱 타이포그래피가 적용된 고속 K-팝 패션 뮤직비디오 제작을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+High-Speed K-pop Fashion MV, luxury fashion advertising + Material Kinetic Typography
+```
+
+### No. 31: 패스트페이스 애니메이션 모션 그래픽 뮤직비디오
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+만화 스타일 캐릭터가 등장하는 빠르고 활기찬 일본식 모션 그래픽 뮤직비디오 제작을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+Create a highly complex, fast-paced 19-second Japanese motion-graphics music-video sequence.
+
+The video must be extremely energetic, visually dense, and continuously changing.
+The main characters are beautiful manga/anime-style
+```
+
+### No. 32: 비키니 차림의 금발 여성이 해변에 서 있는 3D 애니메이션 렌더링
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+긴 트윈테일, 십자형 머리핀, 초록색 눈, 줄무늬 비키니를 입고 열대 해변에 서 있는 3D 애니메이션 스타일의 금발 여성을 생성하기 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+rendu 3D anime, femme adulte blonde aux longs cheveux attachés en couettes avec des rubans noirs, une barrette en croix, yeux verts, très forte poitrine, bikini à rayures noires et blanches à fines bretelles, debout de face sur une plage tropicale
+```
+
+### No. 33: 성관계를 갖는 커플의 크레인 샷
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+구체적인 카메라 움직임으로 묘사된 폭력적인 성적 만남을 설명하는 프롬프트입니다.
+
+#### Prompt
+
+```text
+A woman is lying on her back with her legs spread looking up at the viewer, having violent sex with a man./The camera smoothly crane shot rising up and tilt down to reveal the woman's breasts./The camera smoothly zooms in on her waist.
+```
+
+### No. 34: 아침부터 밤까지의 틸트-시프트 타임랩스
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Magnific
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+내레이션이 포함된, 아침부터 밤까지의 하루를 보여주는 틸트-시프트 타임랩스 영상 제작을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+A whole day in fifteen seconds
+
+Tilt-shift timelapse, morning to night, narration written into the same prompt
+```
+
+### No. 35: 만두 반죽과 소를 준비하는 요리사
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** cocktail peanut
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+요리사가 만두 반죽을 만들고, 큰 만두피를 밀며, 양념된 돼지고기 소를 섞는 과정을 보여주는 영상 프롬프트입니다.
+
+#### Prompt
+
+```text
+The chef prepares a supple dumpling dough, rolls it into a very large thin circular wrapper on a lightly floured wooden board, then mixes seasoned pork filling with cubes of chilled
+```
+
+### No. 36: 부드러운 빛 속 여성의 스마트폰 셀피
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+부드럽고 자연스러운 조명 아래 여성을 촬영한 핸드헬드 셀피 영상 제작을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+integrated_mult_description: [Shot 1] candid shaky handheld smartphone selfie video featuring a voluptuous young woman, single continuous shot. soft diffused natural lighting, low contrast smarpthone quality.
+```
+
+### No. 37: 화장실에서의 항문 성교를 담은 시네마틱 샷
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+밝게 조명된 화장실에서 남성이 아시아 여성에게 강압적으로 항문 성교를 하는 장면을 묘사하는 시네마틱 미디엄 샷을 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+Cinematic medium shot in a brightly lit bathroom. The man stands behind the asian woman, his muscular arms firmly gripping her hips as he performs rapid, forceful anal penetration. His thick, erect penis slides in and out of her anus with high-speed,
+```
+
+### No. 38: 유리 구체에 꿈을 모으는 여인
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ⚙ SYNTARTICA
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+신비로운 여인이 꿈과 현실 사이를 여행하며 잊혀진 꿈들을 유리 구체에 모은다는 내용입니다.
+
+#### Prompt
+
+```text
+A mysterious woman journeys between dream and reality, gathering forgotten dreams inside a glass sphere. When the moon opens a doorway to the impossible, she must choose what to leave behind.
+```
+
+### No. 39: 독수리 테마의 구조 설계 회사 웹사이트
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Mohan raj
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+독수리 구조물 테마와 스크롤 리빌 효과가 적용된 구조 설계 회사의 웹사이트 영상 생성 프롬프트입니다.
+
+#### Prompt
+
+```text
+Website for a Structural Design Firm with Eagle structure theme background and scroll reveal effect in place.
+```
+
+### No. 40: 가면을 쓴 토끼 귀 캐릭터와 카타나
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Sahil Verma
+- **Language:** `ko`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+흑백과 빨강 색조로 이루어진 색상 구성 속에서, 가면을 쓰고 토끼 귀를 가진 인물이 카타나를 들고 있는 애니메이션 오프닝 시퀀스를 위한 프롬프트입니다.
+
+#### Prompt
+
+```text
+Black, white, and one red. A masked figure with rabbit ears and a katana. It turns up on a Queen of Clubs card, in halftone under a red sun, on a checkerboard floor
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2412,4 +2637,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-25.
+> This README is auto-generated. 2026-08-26.

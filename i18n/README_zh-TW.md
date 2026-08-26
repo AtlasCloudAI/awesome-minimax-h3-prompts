@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-92%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **81** |
+| 提示詞總數 | **92** |
 | 分類數 | **17** |
-| 預覽影片數 | **81** |
-| 最後更新 | **2026-08-25** |
+| 預覽影片數 | **92** |
+| 最後更新 | **2026-08-26** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **29**
+- [`Twitter Community`](#category-17): **40**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (29)
+### Twitter Community (40)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2186,6 +2186,231 @@ Create a 15-second, 16:9 landscape video that fully captures the visual language
 Elon explores a late-night food market through crowds, steam, neon signs, close-up
 ```
 
+### No. 30: 高速K-Pop時尚MV與動態文字排版
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Ima Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作高速K-Pop時尚音樂錄影帶的提示，包含奢華廣告風格與動態文字排版。
+
+#### 提示詞
+
+```text
+High-Speed K-pop Fashion MV, luxury fashion advertising + Material Kinetic Typography
+```
+
+### No. 31: 快節奏動漫動態圖形音樂錄影帶
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** goldwing
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作快節奏、充滿活力的日本動態圖形音樂錄影帶的提示，包含漫畫風格角色。
+
+#### 提示詞
+
+```text
+Create a highly complex, fast-paced 19-second Japanese motion-graphics music-video sequence.
+
+The video must be extremely energetic, visually dense, and continuously changing.
+The main characters are beautiful manga/anime-style
+```
+
+### No. 32: 沙灘上比基尼金髮女子的3D動漫渲染圖
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成3D動漫風格金髮女子的提示，她有長雙馬尾、十字髮夾、綠眼睛，身穿條紋比基尼，站在熱帶沙灘上。
+
+#### 提示詞
+
+```text
+rendu 3D anime, femme adulte blonde aux longs cheveux attachés en couettes avec des rubans noirs, une barrette en croix, yeux verts, très forte poitrine, bikini à rayures noires et blanches à fines bretelles, debout de face sur une plage tropicale
+```
+
+### No. 33: 情侶性愛場面的升降鏡頭
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個描述帶有特定攝影機運動的激烈性愛場面的提示。
+
+#### 提示詞
+
+```text
+A woman is lying on her back with her legs spread looking up at the viewer, having violent sex with a man./The camera smoothly crane shot rising up and tilt down to reveal the woman's breasts./The camera smoothly zooms in on her waist.
+```
+
+### No. 34: 從清晨到夜晚的移軸縮時攝影
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Magnific
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作移軸縮時影片的提示，展示從清晨到夜晚的一整天，並整合旁白敘述。
+
+#### 提示詞
+
+```text
+A whole day in fifteen seconds
+
+Tilt-shift timelapse, morning to night, narration written into the same prompt
+```
+
+### No. 35: 廚師準備餃子麵皮與餡料
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** cocktail peanut
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個影片提示，展示廚師製作餃子麵皮、擀製大麵皮，以及混合調味豬肉餡料。
+
+#### 提示詞
+
+```text
+The chef prepares a supple dumpling dough, rolls it into a very large thin circular wrapper on a lightly floured wooden board, then mixes seasoned pork filling with cubes of chilled
+```
+
+### No. 36: 柔和光線下的智慧型手機自拍女子
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作手持自拍影片的提示，主角是一名女子，採用柔和自然光線。
+
+#### 提示詞
+
+```text
+integrated_mult_description: [Shot 1] candid shaky handheld smartphone selfie video featuring a voluptuous young woman, single continuous shot. soft diffused natural lighting, low contrast smarpthone quality.
+```
+
+### No. 37: 浴室肛交場面的電影感鏡頭
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作電影感中景鏡頭的提示，場景在光線明亮的浴室，描繪一名男子對一名亞洲女子進行強力的肛交。
+
+#### 提示詞
+
+```text
+Cinematic medium shot in a brightly lit bathroom. The man stands behind the asian woman, his muscular arms firmly gripping her hips as he performs rapid, forceful anal penetration. His thick, erect penis slides in and out of her anus with high-speed,
+```
+
+### No. 38: 在玻璃球體中收集夢想的女子
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** ⚙ SYNTARTICA
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一名神秘的女子在夢境與現實之間旅行，將被遺忘的夢想收集在一個玻璃球體中。
+
+#### 提示詞
+
+```text
+A mysterious woman journeys between dream and reality, gathering forgotten dreams inside a glass sphere. When the moon opens a doorway to the impossible, she must choose what to leave behind.
+```
+
+### No. 39: 以鷹為主題的結構設計公司網站
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Mohan raj
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成網站影片的提示，該網站為一家結構設計公司，以鷹結構為主題，並具有捲動揭示效果。
+
+#### 提示詞
+
+```text
+Website for a Structural Design Firm with Eagle structure theme background and scroll reveal effect in place.
+```
+
+### No. 40: 持武士刀的蒙面兔耳角色
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Sahil Verma
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作動漫開場動畫的提示，主角是一名蒙面、有兔耳並手持武士刀的角色，採用單色與紅色配色方案。
+
+#### 提示詞
+
+```text
+Black, white, and one red. A masked figure with rabbit ears and a katana. It turns up on a Queen of Clubs card, in halftone under a red sun, on a checkerboard floor
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -2411,4 +2636,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-25.
+> 此 README 為自動生成。 2026-08-26.

@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-81%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-92%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **81** |
+| Total Prompts | **92** |
 | Categories | **17** |
-| Preview Videos | **81** |
-| Last Updated | **2026-08-25** |
+| Preview Videos | **92** |
+| Last Updated | **2026-08-26** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **29**
+- [`Twitter Community`](#category-17): **40**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (29)
+### Twitter Community (40)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2187,6 +2187,231 @@ En prompt för en videoscen som skildrar Elon Musk som utforskar ett livligt, å
 Elon explores a late-night food market through crowds, steam, neon signs, close-up
 ```
 
+### No. 30: Höghastighets K-Pop Mode-MV med Kinetisk Typografi
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Ima Studio
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092457346526241208.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för en höghastighets K-pop mode-musikvideo med lyxreklam och kinetisk typografi.
+
+#### Prompt
+
+```text
+High-Speed K-pop Fashion MV, luxury fashion advertising + Material Kinetic Typography
+```
+
+### No. 31: Snabb Anime Motion Graphics-Musikvideo
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092433860516831614.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för att skapa en snabb, energisk japansk motion graphics-musikvideo med manga-stil karaktärer.
+
+#### Prompt
+
+```text
+Create a highly complex, fast-paced 19-second Japanese motion-graphics music-video sequence.
+
+The video must be extremely energetic, visually dense, and continuously changing.
+The main characters are beautiful manga/anime-style
+```
+
+### No. 32: 3D Anime-rendering av Blond Kvinna i Bikini på Strand
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092414724856074568.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för att generera en 3D anime-stil blond kvinna med långa råttsvansar, ett korshårspänne, gröna ögon och en randig bikini, stående på en tropisk strand.
+
+#### Prompt
+
+```text
+rendu 3D anime, femme adulte blonde aux longs cheveux attachés en couettes avec des rubans noirs, une barrette en croix, yeux verts, très forte poitrine, bikini à rayures noires et blanches à fines bretelles, debout de face sur une plage tropicale
+```
+
+### No. 33: Kranskott av Ett Par som Har Sex
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092384526102048931.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt som beskriver en våldsam sexuell möta med specifika kamerarörelser.
+
+#### Prompt
+
+```text
+A woman is lying on her back with her legs spread looking up at the viewer, having violent sex with a man./The camera smoothly crane shot rising up and tilt down to reveal the woman's breasts./The camera smoothly zooms in on her waist.
+```
+
+### No. 34: Tilt-Shift Timelapse av en Dag från Morgon till Natt
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Magnific
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092371506680746219.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för en tilt-shift timelapse-video som visar en hel dag från morgon till natt med integrerad berättarröst.
+
+#### Prompt
+
+```text
+A whole day in fifteen seconds
+
+Tilt-shift timelapse, morning to night, narration written into the same prompt
+```
+
+### No. 35: Kock Förbereder Deg och Fyllning till Dumplings
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** cocktail peanut
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092363865619317172.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En videoprompt som visar en kock som gör deg till dumplings, kavlar ut en stor degskiva och blandar kryddad fläskfärs.
+
+#### Prompt
+
+```text
+The chef prepares a supple dumpling dough, rolls it into a very large thin circular wrapper on a lightly floured wooden board, then mixes seasoned pork filling with cubes of chilled
+```
+
+### No. 36: Smartphone Selfie av Kvinna i Mjukt Ljus
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092354075534786602.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för ett handhållet selfie-video med en kvinna i mjukt, naturligt ljus.
+
+#### Prompt
+
+```text
+integrated_mult_description: [Shot 1] candid shaky handheld smartphone selfie video featuring a voluptuous young woman, single continuous shot. soft diffused natural lighting, low contrast smarpthone quality.
+```
+
+### No. 37: Filmiskt Skott av Analsex i Badrum
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Prompt Models Studio
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092323876290347032.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för ett filmiskt mediumskott i ett starkt upplyst badrum som avbildar en man som utför kraftfull analsex på en asiatisk kvinna.
+
+#### Prompt
+
+```text
+Cinematic medium shot in a brightly lit bathroom. The man stands behind the asian woman, his muscular arms firmly gripping her hips as he performs rapid, forceful anal penetration. His thick, erect penis slides in and out of her anus with high-speed,
+```
+
+### No. 38: Kvinna som Samlar Drömmar i ett Glasklot
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** ⚙ SYNTARTICA
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092255002127433955.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En mystisk kvinna samlar glömda drömmar i ett glasklot medan hon reser mellan dröm och verklighet.
+
+#### Prompt
+
+```text
+A mysterious woman journeys between dream and reality, gathering forgotten dreams inside a glass sphere. When the moon opens a doorway to the impossible, she must choose what to leave behind.
+```
+
+### No. 39: Webbplats för Strukturdesignföretag med Örntema
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Mohan raj
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092246254520848617.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för att generera en video av en webbplats för ett strukturdesignföretag med ett örnstruktur-tema och scroll reveal-effekter.
+
+#### Prompt
+
+```text
+Website for a Structural Design Firm with Eagle structure theme background and scroll reveal effect in place.
+```
+
+### No. 40: Maskerad Figur med Kaninöron och Katana
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Sahil Verma
+- **Language:** `sv`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092328690268983335.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En prompt för en anime-öppningssekvens med en maskerad figur med kaninöron och en katana i ett monokromt och rött färgschema.
+
+#### Prompt
+
+```text
+Black, white, and one red. A masked figure with rabbit ears and a katana. It turns up on a Queen of Clubs card, in halftone under a red sun, on a checkerboard floor
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2412,4 +2637,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-08-25.
+> This README is auto-generated. 2026-08-26.
