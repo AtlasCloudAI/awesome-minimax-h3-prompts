@@ -1921,5 +1921,101 @@
       "images": [],
       "video": "media/minimax-h3/x_2092328690268983335.mp4"
     }
+  },
+  {
+    "id": "x_2092791969441345680",
+    "sort_order": 141,
+    "title": "Ninja Turtle Yapping About Pizza",
+    "description": "A prompt to generate a video of a 90s live-action Ninja Turtle talking about and eating pizza.",
+    "prompt": "90s live action ninja turtle yapping about pizza and a ninja turtle eating pizza",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2092791969441345680.mp4",
+    "author_name": "Ed Richards",
+    "source_platform": "x",
+    "source_link": "https://x.com/imedrichards/status/2092791969441345680",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092791969441345680",
+      "x_author_handle": "imedrichards",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2092791969441345680.mp4"
+    }
+  },
+  {
+    "id": "x_2092722673847574965",
+    "sort_order": 145,
+    "title": "Alcatraz Escape Stickman Doodle",
+    "description": "A prompt for a 15-second stickman-style video depicting the 1962 Alcatraz escape with high action and tension.",
+    "prompt": "Create a 15-second, 16:9 stickman doodle history piece on the June 1962 Alcatraz escape, maximum physical action and tension throughout, told as one continuous escalating escape",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2092722673847574965.mp4",
+    "author_name": "Koldo Huici",
+    "source_platform": "x",
+    "source_link": "https://x.com/koldo2k/status/2092722673847574965",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092722673847574965",
+      "x_author_handle": "koldo2k",
+      "confidence": "medium",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2092722673847574965.mp4"
+    }
+  },
+  {
+    "id": "x_2092674184946077715",
+    "sort_order": 149,
+    "title": "Blonde Woman Kneeling Over Camera",
+    "description": "Video generado con IA\nPROMPT\nPhoto amateur prise au smartphone, jeune femme adulte blonde aux longs cheveux raides et clairs, sourcils foncés bien dessinés et lèvres pleines et brillantes, entièrement",
+    "prompt": "Video generado con IA\nPROMPT\nPhoto amateur prise au smartphone, jeune femme adulte blonde aux longs cheveux raides et clairs, sourcils foncés bien dessinés et lèvres pleines et brillantes, entièrement nue, agenouillée au-dessus de l’objectif posé au sol, plan en contre-plongée",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2092674184946077715.mp4",
+    "author_name": "Prompt Models Studio",
+    "source_platform": "x",
+    "source_link": "https://x.com/PromptModels/status/2092674184946077715",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092674184946077715",
+      "x_author_handle": "PromptModels",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2092674184946077715.mp4"
+    }
+  },
+  {
+    "id": "x_2092662135545552967",
+    "sort_order": 153,
+    "title": "Fighter In Nonexistent Gym",
+    "description": "Fifteen seconds of a fighter who doesn't exist, in a gym that never did\n\nOne prompt, start to finish.",
+    "prompt": "Fifteen seconds of a fighter who doesn't exist, in a gym that never did\n\nOne prompt, start to finish. Steal it from this thread\n\nCreated using MiniMax H3 Max on Magnific",
+    "category": "Twitter Community",
+    "video_url": "https://static.atlascloud.ai/prompt/minimax-h3/x_2092662135545552967.mp4",
+    "author_name": "Magnific",
+    "source_platform": "x",
+    "source_link": "https://x.com/magnific/status/2092662135545552967",
+    "language": "ko",
+    "featured": false,
+    "source_meta": {
+      "original_id": "2092662135545552967",
+      "x_author_handle": "magnific",
+      "confidence": "low",
+      "needs_preview": true
+    },
+    "local_media": {
+      "images": [],
+      "video": "media/minimax-h3/x_2092662135545552967.mp4"
+    }
   }
 ]

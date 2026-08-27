@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-92%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-96%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **92** |
+| 提示詞總數 | **96** |
 | 分類數 | **17** |
-| 預覽影片數 | **92** |
-| 最後更新 | **2026-08-26** |
+| 預覽影片數 | **96** |
+| 最後更新 | **2026-08-27** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **40**
+- [`Twitter Community`](#category-17): **44**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (40)
+### Twitter Community (44)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2411,6 +2411,96 @@ Website for a Structural Design Firm with Eagle structure theme background and s
 Black, white, and one red. A masked figure with rabbit ears and a katana. It turns up on a Queen of Clubs card, in halftone under a red sun, on a checkerboard floor
 ```
 
+### No. 41: Ninja Turtle Yapping About Pizza
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Ed Richards
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092791969441345680.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092791969441345680.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt to generate a video of a 90s live-action Ninja Turtle talking about and eating pizza.
+
+#### 提示詞
+
+```text
+90s live action ninja turtle yapping about pizza and a ninja turtle eating pizza
+```
+
+### No. 42: Alcatraz Escape Stickman Doodle
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Koldo Huici
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092722673847574965.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092722673847574965.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+A prompt for a 15-second stickman-style video depicting the 1962 Alcatraz escape with high action and tension.
+
+#### 提示詞
+
+```text
+Create a 15-second, 16:9 stickman doodle history piece on the June 1962 Alcatraz escape, maximum physical action and tension throughout, told as one continuous escalating escape
+```
+
+### No. 43: Blonde Woman Kneeling Over Camera
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Prompt Models Studio
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092674184946077715.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092674184946077715.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+Video generado con IA
+PROMPT
+Photo amateur prise au smartphone, jeune femme adulte blonde aux longs cheveux raides et clairs, sourcils foncés bien dessinés et lèvres pleines et brillantes, entièrement
+
+#### 提示詞
+
+```text
+Video generado con IA
+PROMPT
+Photo amateur prise au smartphone, jeune femme adulte blonde aux longs cheveux raides et clairs, sourcils foncés bien dessinés et lèvres pleines et brillantes, entièrement nue, agenouillée au-dessus de l’objectif posé au sol, plan en contre-plongée
+```
+
+### No. 44: Fighter In Nonexistent Gym
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Magnific
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2092662135545552967.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2092662135545552967.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+Fifteen seconds of a fighter who doesn't exist, in a gym that never did
+
+One prompt, start to finish.
+
+#### 提示詞
+
+```text
+Fifteen seconds of a fighter who doesn't exist, in a gym that never did
+
+One prompt, start to finish. Steal it from this thread
+
+Created using MiniMax H3 Max on Magnific
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -2636,4 +2726,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-08-26.
+> 此 README 為自動生成。 2026-08-27.
