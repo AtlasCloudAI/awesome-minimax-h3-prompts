@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-96%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-103%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **96** |
+| Total Prompts | **103** |
 | Categories | **17** |
-| Preview Videos | **96** |
-| Last Updated | **2026-09-08** |
+| Preview Videos | **103** |
+| Last Updated | **2026-09-11** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **44**
+- [`Twitter Community`](#category-17): **51**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (44)
+### Twitter Community (51)
 
 ### No. 1: ذعر وإصلاح قفل صدئ
 
@@ -2502,6 +2502,148 @@ One prompt, start to finish. Steal it from this thread
 Created using MiniMax H3 Max on Magnific
 ```
 
+### No. 45: فيلم واقعي للغاية عن نمط الحياة الكورية
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** 𝑨𝒇𝒓𝒊𝒏
+- **Language:** `ar`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+موجه لإنشاء فيلم وثائقي واقعي للغاية عن نمط الحياة الكورية مع إعدادات تقنية محددة.
+
+#### Prompt
+
+```text
+Format: 15 seconds, vertical 16:9, 2K, 24fps, ultra-realistic cinematic Korean lifestyle film, natural documentary realism, physically accurate motion, subtle film
+```
+
+### No. 46: تسلسل مقرب لعوالم ندى الصباح
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `ar`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+مطالبة لتوليد فيديو واقعي لعوالم صغيرة داخل قطرات ندى الصباح.
+
+#### Prompt
+
+```text
+Create a breathtaking photorealistic cinematic macro sequence centered on MORNING DEW containing tiny living worlds.
+```
+
+### No. 47: مقدمة تسلسلية لمغامرة متعددة الأضلاع
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Rob ✌︎
+- **Language:** `ar`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+مطالبة لفيديو سريع الإيقاع بأسلوب شخصية ثنائية/ثلاثية الأبعاد متعددة الأضلاع، مع مقدمة قصيرة لمغامرة جديدة.
+
+#### Prompt
+
+```text
+Fast paced, 2D/3D, low poly character visual style plus a short intro sequence of a new adventure.
+```
+
+### No. 48: فيديو رسوم متحركة أنيمي عالي الطاقة
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `ar`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+موجه لإنشاء مشهد افتتاحي أنيمي حافل بالطاقة والحنين بأسلوب الرسوم المتحركة.
+
+#### Prompt
+
+```text
+Create a 19-second high-energy anime motion graphics music-video sequence in 16:9.
+
+The visual concept is a colorful, playful, nostalgic Japanese anime opening / promotional video made from many cute
+```
+
+### No. 49: إعلان سيارات مستقبلية فائق الواقعية
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Iqra Saifi
+- **Language:** `ar`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+موجه لإنشاء تسلسل إعلاني بتقنية CGI بدقة 8K فائق الواقعية لسيارة رياضية كهربائية فاخرة مستقبلية.
+
+#### Prompt
+
+```text
+A hyper-realistic, photorealistic 8K CGI advertisement sequence for a futuristic luxury electric concept sports car, styled like a high-end commercial with a sleek, powerful, and sophisticated mood.
+```
+
+### No. 50: مشعر ساحرة قوطي غامق
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `ar`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+موجه سينمائي حي لمشهد ساحرة مع كرة بلورية في غرفة أنيقة للطقوس الغامضة.
+
+#### Prompt
+
+```text
+integrated_multimodal_description:  [Shot 1] Live-action cinematic dark gothic fantasy. Use the supplied reference image only as loose inspiration for the composition and concept of a witch seated behind a crystal ball in an elegant occult chamber.
+```
+
+### No. 51: رؤوس الزهور تلتفت نحو الكاميرا
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Glenn Williams
+- **Language:** `ar`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+مطالبة لفيديو حيث تلتفت مجموعة من رؤوس دوار الشمس في انسجام بعيداً عن الشمس ونحو الكاميرا.
+
+#### Prompt
+
+```text
+the heads turn, all together, away from the sun and toward the camera. Duration: 15s. Camera: locked, flower-head height.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2727,4 +2869,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-09-08.
+> This README is auto-generated. 2026-09-11.

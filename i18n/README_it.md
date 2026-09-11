@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-96%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-103%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [Browse prompts](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Submit your prompt](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [Generate with Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [Get an API key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **96** |
+| Total Prompts | **103** |
 | Categories | **17** |
-| Preview Videos | **96** |
-| Last Updated | **2026-09-08** |
+| Preview Videos | **103** |
+| Last Updated | **2026-09-11** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 - [`Audio & Dialogue Editing`](#category-14): **1**
 - [`Precise Instruction Following`](#category-15): **4**
 - [`Style Presets`](#category-16): **2**
-- [`Twitter Community`](#category-17): **44**
+- [`Twitter Community`](#category-17): **51**
 
 <a id="all-prompts"></a>
 
@@ -1594,7 +1594,7 @@ A nostalgic 15-second video blends live-action tram footage with hand-drawn glow
 
 <a id="category-17"></a>
 
-### Twitter Community (44)
+### Twitter Community (51)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2502,6 +2502,148 @@ One prompt, start to finish. Steal it from this thread
 Created using MiniMax H3 Max on Magnific
 ```
 
+### No. 45: Film Ultra-Realistico sullo Stile di Vita Coreano
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** 𝑨𝒇𝒓𝒊𝒏
+- **Language:** `it`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt per la creazione di un film ultra-realistico, in stile documentaristico, sullo stile di vita coreano, con impostazioni tecniche specifiche.
+
+#### Prompt
+
+```text
+Format: 15 seconds, vertical 16:9, 2K, 24fps, ultra-realistic cinematic Korean lifestyle film, natural documentary realism, physically accurate motion, subtle film
+```
+
+### No. 46: Sequenza Macrofotografica dei Mondi nella Rugiada Mattutina
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt per generare un video fotorealistico di mondi in miniatura all'interno della rugiada del mattino.
+
+#### Prompt
+
+```text
+Create a breathtaking photorealistic cinematic macro sequence centered on MORNING DEW containing tiny living worlds.
+```
+
+### No. 47: Sequenza Introduttiva per un'Avventura in Low Poly
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Rob ✌︎
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt per un video dinamico con uno stile di personaggio low poly 2D/3D e una breve sequenza introduttiva per una nuova avventura.
+
+#### Prompt
+
+```text
+Fast paced, 2D/3D, low poly character visual style plus a short intro sequence of a new adventure.
+```
+
+### No. 48: Video di Motion Graphics Anime ad Alta Energia
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** goldwing
+- **Language:** `it`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt per la creazione di una sequenza di apertura anime ad alta energia e nostalgica, in stile motion graphics.
+
+#### Prompt
+
+```text
+Create a 19-second high-energy anime motion graphics music-video sequence in 16:9.
+
+The visual concept is a colorful, playful, nostalgic Japanese anime opening / promotional video made from many cute
+```
+
+### No. 49: Pubblicità Iper-Realistica per un'Auto Futuristica
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Iqra Saifi
+- **Language:** `it`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt per generare una sequenza pubblicitaria CGI iper-realistica in 8K per un'auto sportiva elettrica di lusso concettuale e futuristica.
+
+#### Prompt
+
+```text
+A hyper-realistic, photorealistic 8K CGI advertisement sequence for a futuristic luxury electric concept sports car, styled like a high-end commercial with a sleek, powerful, and sophisticated mood.
+```
+
+### No. 50: Scena di una Strega in un Fantasy Gotico Oscuro
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** FoldingEnd A.I.
+- **Language:** `it`
+- **Video:** [View](https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt cinematografico live-action per una strega con una sfera di cristallo in una camera occulta elegante.
+
+#### Prompt
+
+```text
+integrated_multimodal_description:  [Shot 1] Live-action cinematic dark gothic fantasy. Use the supplied reference image only as loose inspiration for the composition and concept of a witch seated behind a crystal ball in an elegant occult chamber.
+```
+
+### No. 51: Girasoli che si Girano Verso la Fotocamera
+
+- **Category:** `Twitter Community`
+- **Source:** `x`
+- **Author:** Glenn Williams
+- **Language:** `it`
+- **Video:** [View](https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un prompt video in cui una folla di girasoli si gira all'unisono, allontanandosi dal sole e orientandosi verso la fotocamera.
+
+#### Prompt
+
+```text
+the heads turn, all together, away from the sun and toward the camera. Duration: 15s. Camera: locked, flower-head height.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 Featured Prompts
@@ -2727,4 +2869,4 @@ npx tsc --noEmit
 
 > All prompts are shared for learning, organization, and discovery. Open an issue if anything should be removed.
 
-> This README is auto-generated. 2026-09-08.
+> This README is auto-generated. 2026-09-11.

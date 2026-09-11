@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-minimax-h3-prompts?style=social)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-96%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-103%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts)
 
 | [瀏覽提示詞](https://www.atlascloud.ai/prompts-hub/minimax-h3-prompt?utm_source=github&utm_campaign=awesome-minimax-h3-prompts&locale=zh-TW) | [提交提示詞](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts/issues/new?template=prompt.yml) | [在 Atlas Cloud 生成](https://www.atlascloud.ai/?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) | [取得 API Key](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_campaign=awesome-minimax-h3-prompts) |
 |---|---|---|---|
@@ -97,10 +97,10 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **96** |
+| 提示詞總數 | **103** |
 | 分類數 | **17** |
-| 預覽影片數 | **96** |
-| 最後更新 | **2026-09-08** |
+| 預覽影片數 | **103** |
+| 最後更新 | **2026-09-11** |
 
 <a id="browse-by-category"></a>
 
@@ -123,7 +123,7 @@ MiniMax H3 是 MiniMax 推出的通用多模態影片模型。它不把圖像、
 - [`声音台词编辑`](#category-14): **1**
 - [`精准指令遵循`](#category-15): **4**
 - [`特定风格`](#category-16): **2**
-- [`Twitter Community`](#category-17): **44**
+- [`Twitter Community`](#category-17): **51**
 
 <a id="all-prompts"></a>
 
@@ -1593,7 +1593,7 @@ https://arena-test.xaminim.com/?case_id=2337
 
 <a id="category-17"></a>
 
-### Twitter Community (44)
+### Twitter Community (51)
 
 ### No. 1: Rusted Padlock Panic And Repair
 
@@ -2501,6 +2501,148 @@ One prompt, start to finish. Steal it from this thread
 Created using MiniMax H3 Max on Magnific
 ```
 
+### No. 45: 超現實韓國生活風格影片
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** 𝑨𝒇𝒓𝒊𝒏
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097879792737742848/vid/avc1/1344x768/vfg_Iya-org_pFEu.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於創作超現實、紀錄片風格韓國生活影片的提示，包含特定技術設定。
+
+#### 提示詞
+
+```text
+Format: 15 seconds, vertical 16:9, 2K, 24fps, ultra-realistic cinematic Korean lifestyle film, natural documentary realism, physically accurate motion, subtle film
+```
+
+### No. 46: 晨露微觀世界的宏觀序列
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098207683203436971.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成晨露中微小世界之寫實影片的提示。
+
+#### 提示詞
+
+```text
+Create a breathtaking photorealistic cinematic macro sequence centered on MORNING DEW containing tiny living worlds.
+```
+
+### No. 47: 低多邊形冒險開場序列
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Rob ✌︎
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098163639760867393.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成快節奏影片的提示，採用2D/3D低多邊形角色風格，並包含一段新冒險的簡短開場序列。
+
+#### 提示詞
+
+```text
+Fast paced, 2D/3D, low poly character visual style plus a short intro sequence of a new adventure.
+```
+
+### No. 48: 高能量動漫動態圖形影片
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** goldwing
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097855636960903168/vid/avc1/864x480/8Xj3hPWrLVeYw9TB.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於以動態圖形風格創作高能量、懷舊動漫開場畫面的提示。
+
+#### 提示詞
+
+```text
+Create a 19-second high-energy anime motion graphics music-video sequence in 16:9.
+
+The visual concept is a colorful, playful, nostalgic Japanese anime opening / promotional video made from many cute
+```
+
+### No. 49: 超現實未來感汽車廣告
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Iqra Saifi
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097771366909194241/vid/avc1/1080x1440/Z4WKsCRkMkrVcf_w.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個用於生成超現實8K CGI廣告片段的提示，內容為一款未來感豪華電動概念跑車。
+
+#### 提示詞
+
+```text
+A hyper-realistic, photorealistic 8K CGI advertisement sequence for a futuristic luxury electric concept sports car, styled like a high-end commercial with a sleek, powerful, and sophisticated mood.
+```
+
+### No. 50: 黑暗哥德奇幻女巫場景
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** FoldingEnd A.I.
+- **語言:** `zh-TW`
+- **影片:** [查看](https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4)
+
+<video src="https://video.twimg.com/amplify_video/2097706003324129280/vid/avc1/2560x1440/KudHqFfevMkn4Wb9.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個真人電影風格的提示，描述一位手持水晶球的女巫身處優雅的奧秘儀式廳。
+
+#### 提示詞
+
+```text
+integrated_multimodal_description:  [Shot 1] Live-action cinematic dark gothic fantasy. Use the supplied reference image only as loose inspiration for the composition and concept of a witch seated behind a crystal ball in an elegant occult chamber.
+```
+
+### No. 51: 花冠齊轉面向鏡頭
+
+- **分類:** `Twitter Community`
+- **來源:** `x`
+- **作者:** Glenn Williams
+- **語言:** `zh-TW`
+- **影片:** [查看](https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4)
+
+<video src="https://static.atlascloud.ai/prompt/minimax-h3/x_2098144465697288672.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+一個影片提示，描述一群向日葵的花冠同步從背對太陽轉為朝向鏡頭。
+
+#### 提示詞
+
+```text
+the heads turn, all together, away from the sun and toward the camera. Duration: 15s. Camera: locked, flower-head height.
+```
+
 <a id="featured-prompts"></a>
 
 ## 🔥 精選提示詞
@@ -2726,4 +2868,4 @@ npx tsc --noEmit
 
 > 所有提示詞僅用於學習、整理與檢索。如有內容需要移除，請提交 issue。
 
-> 此 README 為自動生成。 2026-09-08.
+> 此 README 為自動生成。 2026-09-11.
